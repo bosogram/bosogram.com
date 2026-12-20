@@ -63,6 +63,7 @@
  "s_h": "Dois anos de pedidos, duas horas de trabalho",
  "story": [
   "Há dois anos, o Telegram parou de notar quem o usa no computador.",
+  "O bug de rolagem não aparecia para todo mundo: dependia da resolução da tela. O Telegram não ligou. Lá só pensam em quem nunca larga o celular.",
   "As reclamações se acumularam. Escrevi para todo mundo que consegui alcançar e pedi a amigos que passassem adiante. Escrevi também para Pavel Durov. Uma mensagem para ele custa 150 dólares, e paguei por cada uma. Não veio resposta.",
   "Aí veio um sábado à noite e mais um iPhone quebrado na parede. Eu precisava achar uma coisa no Telegram, e no celular isso significa acabar com os dedos, estragar a vista e se esticar até algum lugar além da borda da tela.",
   "Então me sentei na frente do Mac e fiz minha própria versão. Coloquei uma barra de rolagem que dá para ver e agarrar, e comecei a resolver os bugs.",

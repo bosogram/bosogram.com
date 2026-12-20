@@ -63,6 +63,7 @@
  "s_h": "Deux ans à demander, deux heures de travail",
  "story": [
   "Il y a deux ans, Telegram a cessé de voir les gens qui l’utilisent sur un ordinateur.",
+  "Le bug de défilement ne touchait pas tout le monde : il dépendait de la résolution de l’écran. Telegram s’en fichait. Là-bas, on ne pense qu’à ceux qui ne lâchent jamais leur téléphone.",
   "Les plaintes se sont accumulées. J’ai écrit à tous ceux que je pouvais joindre et demandé à des amis de faire passer le mot. J’ai aussi écrit à Pavel Durov. Lui envoyer un message coûte 150 dollars, et j’ai payé à chaque fois. Aucune réponse.",
   "Puis il y a eu un samedi soir et un iPhone de plus fracassé contre le mur. Je devais retrouver quelque chose dans Telegram. Sur un téléphone, cela veut dire se casser les doigts, s’abîmer les yeux et aller chercher quelque part au-delà du bord de l’écran.",
   "Alors j’ai ouvert le Mac et j’ai fait ma propre version. J’y ai mis une barre de défilement qui se voit et qui s’attrape, puis je m’en suis pris aux bugs.",
