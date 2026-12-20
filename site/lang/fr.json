@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram : client Telegram pour Mac aux barres de défilement qui restent",
+ "desc": "Bosogram est un client Telegram non officiel pour Mac. Discussions, listes et panneaux gardent à l’écran une large barre de défilement, à faire glisser. En développement.",
+ "h1": "La barre reste là.",
+ "sub": "Bosogram est un client Telegram non officiel pour Mac. Chaque longue discussion, chaque longue liste garde à l’écran une barre de défilement assez large pour être saisie.",
+ "status": "En développement. Pas encore de téléchargement.",
+ "free": "Logiciel libre et gratuit, sous licence {gpl}. Retrouvez-nous sur {gh}.",
+ "task": "Le code de la porte est quelque part dans cette discussion. Faites glisser la barre.",
+ "found": "Le voilà : 4417.",
+ "mode": "Barres de défilement",
+ "off": "Habituelles",
+ "on": "Bosogram",
+ "demo_note": "Démo interactive, pas une capture d’écran",
+ "chat_title": "Nouvel appart",
+ "chat_sub": "Mira, Tom, vous",
+ "search": "Rechercher",
+ "msg": "Écrire un message",
+ "list_label": "Liste des discussions",
+ "conv_label": "Fil de la discussion",
+ "w_h": "Trois points, c’était trop fin",
+ "w_p": "Telegram pour Mac dessine une barre de 3 points et l’efface dès que vous vous arrêtez. Dans les discussions, les listes et les réglages, Bosogram en dessine une de 8 points, la laisse en place et l’élargit à 10 quand le pointeur arrive.",
+ "bars": [
+  [
+   "3 pt",
+   "Telegram pour Mac au repos, avant de s’effacer"
+  ],
+  [
+   "8 pt",
+   "Bosogram au repos"
+  ],
+  [
+   "10 pt",
+   "Bosogram sous le pointeur"
+  ]
+ ],
+ "scale": "Agrandi, proportions exactes",
+ "p_h": "Partout où il y a une suite",
+ "p_p": "Y compris là où l’app d’origine désactive sa barre.",
+ "places": [
+  [
+   "Discussions",
+   "La liste des discussions, et chacune d’entre elles."
+  ],
+  [
+   "Champ de message",
+   "Les longs messages, pendant que vous les écrivez."
+  ],
+  [
+   "Brouillons",
+   "L’aperçu d’un brouillon mis en forme."
+  ],
+  [
+   "Légendes",
+   "Les longs textes sous les photos, les vidéos et les stories."
+  ],
+  [
+   "Réglages",
+   "Chaque page qui dépasse de la fenêtre."
+  ]
+ ],
+ "rule1": "La barre se pose par-dessus le bord : le texte garde toute sa largeur.",
+ "rule2": "Quand tout tient dans la fenêtre, il n’y a pas de barre.",
+ "s_h": "Deux ans à demander, deux heures de travail",
+ "story": [
+  "Il y a deux ans, Telegram a cessé de voir les gens qui l’utilisent sur un ordinateur.",
+  "Les plaintes se sont accumulées. J’ai écrit à tous ceux que je pouvais joindre et demandé à des amis de faire passer le mot. J’ai aussi écrit à Pavel Durov. Lui envoyer un message coûte 150 dollars, et j’ai payé à chaque fois. Aucune réponse.",
+  "Puis il y a eu un samedi soir et un iPhone de plus fracassé contre le mur. Je devais retrouver quelque chose dans Telegram. Sur un téléphone, cela veut dire se casser les doigts, s’abîmer les yeux et aller chercher quelque part au-delà du bord de l’écran.",
+  "Alors j’ai ouvert le Mac et j’ai fait ma propre version. J’y ai mis une barre de défilement qui se voit et qui s’attrape, puis je m’en suis pris aux bugs.",
+  "Cela a pris deux heures."
+ ],
+ "asis": "Bosogram est un logiciel libre sous licence {gpl}. Il est fourni tel quel, sans aucune garantie.",
+ "q_h": "Avant de demander",
+ "qa": [
+  [
+   "Quand pourrai-je le télécharger ?",
+   "Pas tout de suite. La première version est en cours d’assemblage et de vérification. Le téléchargement apparaîtra sur cette page."
+  ],
+  [
+   "Est-ce que c’est Telegram ?",
+   "Non. C’est une app distincte, créée par {boso}. Elle utilise la Telegram API, et vous vous connectez avec votre compte Telegram existant."
+  ],
+  [
+   "Puis-je garder l’app habituelle ?",
+   "Oui. Bosogram est une app distincte, qui s’installe à côté."
+  ],
+  [
+   "Le code est-il ouvert ?",
+   "Oui. Bosogram est basé sur le code source publié de Telegram for macOS et en conserve la licence, la {gpl} : vous pouvez l’utiliser, l’étudier, le modifier et le partager. Ce site et l’icône sont déjà sur {gh}. Le code source de l’app y sera publié avec la première version."
+  ]
+ ],
+ "end": "Rien ne se cache.",
+ "cats": "Dédié à trois chats bien-aimés.",
+ "legal": "Bosogram est une app non officielle. Elle utilise la Telegram API et fait partie de l’écosystème Telegram, mais elle n’est ni créée ni approuvée par Telegram.",
+ "privacy": "Ce site ne dépose aucun cookie et n’utilise aucun outil de mesure d’audience.",
+ "made": "Créé par BOSO",
+ "lic": "Licence : GNU GPL v2",
+ "skip": "Aller au contenu",
+ "lang_label": "Langue",
+ "days": [
+  "3 mars",
+  "4 mars",
+  "18 mars",
+  "2 avril",
+  "Aujourd’hui"
+ ],
+ "chats": [
+  [
+   "Nouvel appart",
+   "Mira : Remonte le fil.",
+   "14:20",
+   ""
+  ],
+  [
+   "Papa",
+   "Appelle d’abord le plombier",
+   "13:02",
+   "2"
+  ],
+  [
+   "Club de lecture",
+   "Chapitre neuf pour vendredi",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Photo",
+   "11:15",
+   "1"
+  ],
+  [
+   "Course du mardi",
+   "Six heures, c’est trop tôt",
+   "10:58",
+   ""
+  ],
+  [
+   "Studio",
+   "Les fichiers sont dans le dossier",
+   "09:30",
+   ""
+  ],
+  [
+   "Léo",
+   "Merci !",
+   "09:12",
+   ""
+  ],
+  [
+   "Voisins",
+   "Colis au troisième étage",
+   "sam.",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "On se retrouve à la gare",
+   "sam.",
+   ""
+  ],
+  [
+   "Jardin",
+   "Le figuier a survécu",
+   "ven.",
+   ""
+  ],
+  [
+   "Dentiste",
+   "Lundi, 15:00",
+   "ven.",
+   ""
+  ],
+  [
+   "Max",
+   "Message vocal",
+   "jeu.",
+   ""
+  ],
+  [
+   "Cap au nord",
+   "Ferry à sept heures",
+   "jeu.",
+   ""
+  ],
+  [
+   "Olga",
+   "J’ai retrouvé ton écharpe",
+   "mer.",
+   ""
+  ],
+  [
+   "Échecs",
+   "À toi de jouer",
+   "mer.",
+   ""
+  ],
+  [
+   "Messages enregistrés",
+   "Peinture : RAL 7044",
+   "mar.",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "On a l’appart !"
+  ],
+  [
+   "Tom",
+   "Troisième étage sans ascenseur. J’ai déjà commencé à râler."
+  ],
+  [
+   "me",
+   "Qui porte le piano ?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Pas Tom."
+  ],
+  [
+   "me",
+   "On a les clés quand ?"
+  ],
+  [
+   "Mira",
+   "Demain à dix heures. Le proprio les laissera en bas."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "J’y suis. La porte veut un code."
+  ],
+  [
+   "*",
+   "Mira",
+   "Code de la porte : 4417, puis la touche avec la clé."
+  ],
+  [
+   "Tom",
+   "C’est bon, je suis entré. Ça sent la peinture et les bonnes décisions."
+  ],
+  [
+   "me",
+   "Tu peux mesurer le mur de la cuisine, s’il te plaît ?"
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "L’étagère fait 2,65."
+  ],
+  [
+   "Mira",
+   "Évidemment."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "L’électricien passe jeudi, entre neuf heures et jeudi soir."
+  ],
+  [
+   "me",
+   "J’y serai avec un livre."
+  ],
+  [
+   "Tom",
+   "Prends-en deux."
+  ],
+  [
+   "me",
+   "Il est passé. Quatre prises marchent, la dernière a son caractère."
+  ],
+  [
+   "Mira",
+   "Laquelle ?"
+  ],
+  [
+   "me",
+   "Celle derrière le frigo."
+  ],
+  [
+   "Tom",
+   "Donc personne n’en saura rien."
+  ],
+  [
+   "Mira",
+   "Moi, je le saurai."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "La camionnette est réservée pour samedi, huit heures du matin."
+  ],
+  [
+   "me",
+   "Huit heures, c’est une rumeur."
+  ],
+  [
+   "Mira",
+   "Les cartons sont numérotés. La cuisine, c’est de 1 à 14."
+  ],
+  [
+   "Tom",
+   "Il y a quoi dans le 15 ?"
+  ],
+  [
+   "Mira",
+   "On ne parle pas du 15."
+  ],
+  [
+   "me",
+   "Il fait un drôle de bruit."
+  ],
+  [
+   "Tom",
+   "Le piano reste chez ma sœur."
+  ],
+  [
+   "Mira",
+   "Meilleur message de cette discussion."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "Le dernier carton est en haut."
+  ],
+  [
+   "me",
+   "La lampe est en vie ?"
+  ],
+  [
+   "Tom",
+   "La lampe a survécu."
+  ],
+  [
+   "me",
+   "Attends, c’était quoi déjà, le code de la porte ?"
+  ],
+  [
+   "Mira",
+   "Remonte le fil."
+  ]
+ ]
+}

@@ -1,7 +1,8 @@
 """Все слова сайта на двух языках. Каждое утверждение о программе сверено с кодом ~/TelegramScroll (полосы 3 / 8 / 10 точек, где они стоят)."""
+import json, pathlib
+
 T = {
 "en": dict(
-  lang="en", path="/", other="/ru/", other_name="Русский", other_lang="ru",
   title="Bosogram: a Telegram client for Mac with scrollbars that stay",
   desc="Bosogram is an unofficial Telegram client for Mac. Chats, lists and panels keep a wide scrollbar on screen, and you can drag it. In development.",
   h1="The scrollbar stays.",
@@ -36,7 +37,7 @@ T = {
   end="Nothing hides.",
   cats="Dedicated to three beloved cats.",
   legal="Bosogram is an unofficial app. It uses the Telegram API and is part of the Telegram ecosystem, but it is not made or endorsed by Telegram.",
-  privacy="This site sets no cookies and runs no analytics.", made="Made by BOSO", lic="License: GNU GPL v2", skip="Skip to content",
+  privacy="This site sets no cookies and runs no analytics.", made="Made by BOSO", lic="License: GNU GPL v2", skip="Skip to content", lang_label="Language",
   days=["3 March", "4 March", "18 March", "2 April", "Today"],
   chats=[("New flat", "Mira: Scroll up.", "14:20", ""), ("Dad", "Call the plumber first", "13:02", "2"), ("Book club", "Chapter nine by Friday", "12:41", ""), ("Nina", "Photo", "11:15", "1"),
          ("Running, Tuesday", "Six is too early", "10:58", ""), ("Studio", "Files are in the folder", "09:30", ""), ("Leo", "Thanks!", "09:12", ""), ("Neighbours", "Parcel on the third floor", "Sat", "7"),
@@ -50,7 +51,6 @@ T = {
         ("Tom", "The piano stays with my sister."), ("Mira", "Best message in this chat."), ("#", 4), ("Mira", "Last box is upstairs."), ("me", "Is the lamp alive?"), ("Tom", "The lamp made it."), ("me", "Wait, what was the door code again?"), ("Mira", "Scroll up.")],
 ),
 "ru": dict(
-  lang="ru", path="/ru/", other="/", other_name="English", other_lang="en",
   title="Bosogram: клиент Telegram для Mac, где полоса прокрутки всегда видна",
   desc="Bosogram: неофициальный клиент Telegram для Mac. В чатах, списках и панелях широкая полоса прокрутки всегда на экране, и её можно тянуть. В разработке.",
   h1="Полоса всегда на виду.",
@@ -85,7 +85,7 @@ T = {
   end="Ничего не прячется.",
   cats="Посвящается любимым трём котам.",
   legal="Bosogram — неофициальная программа. Она использует Telegram API и относится к экосистеме Telegram, но Telegram её не выпускает и не одобряет.",
-  privacy="На сайте нет cookie и счётчиков посещений.", made="Сделано в BOSO", lic="Лицензия GNU GPL v2", skip="К содержанию",
+  privacy="На сайте нет cookie и счётчиков посещений.", made="Сделано в BOSO", lic="Лицензия GNU GPL v2", skip="К содержанию", lang_label="Язык",
   days=["3 марта", "4 марта", "18 марта", "2 апреля", "Сегодня"],
   chats=[("Новая квартира", "Мира: Листай вверх.", "14:20", ""), ("Папа", "Сначала вызови сантехника", "13:02", "2"), ("Книжный клуб", "Девятая глава к пятнице", "12:41", ""), ("Нина", "Фотография", "11:15", "1"),
          ("Бег по вторникам", "Шесть утра — это рано", "10:58", ""), ("Студия", "Файлы в папке", "09:30", ""), ("Лео", "Спасибо!", "09:12", ""), ("Соседи", "Посылка на третьем этаже", "сб", "7"),
@@ -98,3 +98,21 @@ T = {
         ("#", 3), ("Том", "Машина заказана на субботу, восемь утра."), ("me", "Восемь утра — это слухи."), ("Мира", "Коробки пронумерованы. Кухня с 1 по 14."), ("Том", "А что в 15?"), ("Мира", "О пятнадцатой мы не говорим."), ("me", "Она гремит."),
         ("Том", "Пианино остаётся у сестры."), ("Мира", "Лучшее сообщение в этом чате."), ("#", 4), ("Мира", "Последняя коробка наверху."), ("me", "Лампа жива?"), ("Том", "Лампа доехала."), ("me", "Стоп, а какой код у двери?"), ("Мира", "Листай вверх.")],
 )}
+
+# Код в адресе: (lang для браузера и поисковиков, название языка). Английский лежит в корне, остальные в /код/. Тексты en и ru здесь, прочие в lang/код.json.
+LANGS = {"en": ("en", "English"), "ar": ("ar", "العربية"), "de": ("de", "Deutsch"), "es": ("es", "Español"), "fa": ("fa", "فارسی"), "fr": ("fr", "Français"),
+         "hi": ("hi", "हिन्दी"), "id": ("id", "Bahasa Indonesia"), "it": ("it", "Italiano"), "ja": ("ja", "日本語"), "ko": ("ko", "한국어"), "nl": ("nl", "Nederlands"),
+         "pl": ("pl", "Polski"), "pt": ("pt-BR", "Português"), "ru": ("ru", "Русский"), "tr": ("tr", "Türkçe"), "uk": ("uk", "Українська"), "uz": ("uz", "O‘zbekcha"),
+         "vi": ("vi", "Tiếng Việt"), "zh": ("zh-Hans", "简体中文")}
+RTL = {"ar", "fa"}
+SKIP = {"code", "lang", "path", "name", "dir"}
+EN = dict(T["en"])
+
+
+def load():      # все языки, у которых есть текст
+    out = {}
+    for c, (lang, name) in LANGS.items():
+        f = pathlib.Path(__file__).parent / "lang" / f"{c}.json"
+        t = T.get(c) or (json.loads(f.read_text()) if f.exists() else None)
+        if t: out[c] = dict(t, code=c, lang=lang, name=name, path="/" if c == "en" else f"/{c}/", dir="rtl" if c in RTL else "ltr")
+    return out

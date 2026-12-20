@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram: Mac uchun aylantirish tasmasi yo‘qolmaydigan Telegram mijozi",
+ "desc": "Bosogram: Mac uchun norasmiy Telegram mijozi. Chatlar, ro‘yxatlar va panellarda keng aylantirish tasmasi doim ekranda turadi, uni tortsa bo‘ladi. Ishlab chiqilmoqda.",
+ "h1": "Tasma joyida qoladi.",
+ "sub": "Bosogram: Mac uchun norasmiy Telegram mijozi. Har bir uzun chat va ro‘yxatda aylantirish tasmasi ekranda turadi, kengligi ushlashga qulay.",
+ "status": "Ishlab chiqilmoqda. Hozircha yuklab bo‘lmaydi.",
+ "free": "Bepul va erkin dastur, {gpl} litsenziyasi ostida. Biz {gh} saytidamiz.",
+ "task": "Eshik kodi shu chatning bir joyida. Tasmani torting.",
+ "found": "Mana u: 4417.",
+ "mode": "Tasmalar",
+ "off": "Odatdagi",
+ "on": "Bosogram",
+ "demo_note": "Skrinshot emas, jonli namuna",
+ "chat_title": "Yangi kvartira",
+ "chat_sub": "Mira, Tom, siz",
+ "search": "Qidiruv",
+ "msg": "Xabar",
+ "list_label": "Chatlar ro‘yxati",
+ "conv_label": "Suhbat",
+ "w_h": "Uch punkt juda ingichka edi",
+ "w_p": "Mac uchun Telegram 3 punktli tasma chizadi va siz to‘xtashingiz bilan uni yashiradi. Bosogram chatlar, ro‘yxatlar va sozlamalarda 8 punktli tasma chizadi, uni joyida qoldiradi va kursor kelganda 10 punktgacha kengaytiradi.",
+ "bars": [
+  [
+   "3 pt",
+   "Mac uchun Telegram, tinch holatda, keyin yo‘qoladi"
+  ],
+  [
+   "8 pt",
+   "Bosogram, tinch holatda"
+  ],
+  [
+   "10 pt",
+   "Bosogram, kursor ostida"
+  ]
+ ],
+ "scale": "Kattalashtirilgan, nisbatlar aniq",
+ "p_h": "Pastda davomi bor hamma joyda",
+ "p_p": "Asl dastur tasmasini o‘chirib qo‘ygan joylarda ham.",
+ "places": [
+  [
+   "Chatlar",
+   "Suhbatlar ro‘yxati va undagi har bir suhbat."
+  ],
+  [
+   "Xabar maydoni",
+   "Uzun xabar, hali yozayotganingizda ham."
+  ],
+  [
+   "Qoralamalar",
+   "Formatlangan qoralamani oldindan ko‘rish."
+  ],
+  [
+   "Izohlar",
+   "Rasm, video va hikoyalar ostidagi uzun matn."
+  ],
+  [
+   "Sozlamalar",
+   "Oynaga sig‘magan har bir sahifa."
+  ]
+ ],
+ "rule1": "Tasma chet ustida turadi, shuning uchun matn toraymaydi.",
+ "rule2": "Hammasi sig‘sa, tasma yo‘q.",
+ "s_h": "Ikki yil iltimos, ikki soat ish",
+ "story": [
+  "Ikki yil oldin Telegram undan kompyuterda foydalanadigan odamlarni payqamay qo‘ydi.",
+  "Shikoyatlar yig‘ilib ketdi. Qo‘lim yetgan hammaga yozdim, do‘stlarimdan ham yetkazib qo‘yishni so‘radim. Pavel Durovga ham yozdim. Unga bitta xabar 150 dollar turadi, har biriga pul to‘ladim. Javob kelmadi.",
+  "Keyin shanba oqshomi keldi, yana bitta iPhone devorga urilib sindi. Telegramdan bir narsani topib olishim kerak edi. Telefonda bu barmoqlarni qiynash, ko‘zni buzish va ekran chetidan nariga, allaqayerga cho‘zilish degani.",
+  "Shunda Mac oldiga o‘tirib, o‘z versiyamni yasadim. Unga ko‘rinib turadigan va ushlasa bo‘ladigan aylantirish tasmasini qo‘ydim, keyin xatolarga kirishdim.",
+  "Ikki soat ketdi."
+ ],
+ "asis": "Bosogram — {gpl} litsenziyasi ostidagi erkin dastur. Boricha, hech qanday kafolatsiz taqdim etiladi.",
+ "q_h": "So‘rashingizdan oldin",
+ "qa": [
+  [
+   "Qachon yuklab olsam bo‘ladi?",
+   "Hozircha yo‘q. Birinchi versiya hozir yig‘ilmoqda va tekshirilmoqda. Yuklab olish havolasi shu sahifada paydo bo‘ladi."
+  ],
+  [
+   "Bu Telegrammi?",
+   "Yo‘q. Bu alohida dastur, uni {boso} ishlab chiqadi. U Telegram API orqali ishlaydi, kirish esa o‘zingizdagi Telegram hisobi bilan."
+  ],
+  [
+   "Odatdagi Telegram qolaveradimi?",
+   "Ha. Bosogram alohida dastur va uning yonida turadi."
+  ],
+  [
+   "Kodi ochiqmi?",
+   "Ha. Bosogram Telegram for macOS dasturining e’lon qilingan kodiga asoslangan va uning litsenziyasini saqlaydi: {gpl}. Dasturdan foydalanish, uni o‘rganish, o‘zgartirish va boshqalarga ulashish mumkin. Bu sayt va ikonka allaqachon {gh} saytida. Dastur kodi u yerda birinchi versiya bilan birga paydo bo‘ladi."
+  ]
+ ],
+ "end": "Hech narsa yashirinmaydi.",
+ "cats": "Uchta suyukli mushukka bag‘ishlanadi.",
+ "legal": "Bosogram — norasmiy dastur. U Telegram API’dan foydalanadi va Telegram ekotizimining bir qismi, lekin uni Telegram ishlab chiqmagan va ma’qullamagan.",
+ "privacy": "Bu sayt cookie saqlamaydi va tashriflar tahlilini yuritmaydi.",
+ "made": "BOSO ishlab chiqqan",
+ "lic": "Litsenziya: GNU GPL v2",
+ "skip": "Asosiy qismga o‘tish",
+ "lang_label": "Til",
+ "days": [
+  "3-mart",
+  "4-mart",
+  "18-mart",
+  "2-aprel",
+  "Bugun"
+ ],
+ "chats": [
+  [
+   "Yangi kvartira",
+   "Mira: Tepaga aylantir.",
+   "14:20",
+   ""
+  ],
+  [
+   "Dadam",
+   "Avval santexnikni chaqir",
+   "13:02",
+   "2"
+  ],
+  [
+   "Kitob klubi",
+   "Jumagacha to‘qqizinchi bob",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Rasm",
+   "11:15",
+   "1"
+  ],
+  [
+   "Seshanba yugurishi",
+   "Olti juda erta",
+   "10:58",
+   ""
+  ],
+  [
+   "Studiya",
+   "Fayllar papkada",
+   "09:30",
+   ""
+  ],
+  [
+   "Leo",
+   "Rahmat!",
+   "09:12",
+   ""
+  ],
+  [
+   "Qo‘shnilar",
+   "Uchinchi qavatda posilka bor",
+   "Shan",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "Vokzalda ko‘rishamiz",
+   "Shan",
+   ""
+  ],
+  [
+   "Bog‘",
+   "Anjir omon qoldi",
+   "Jum",
+   ""
+  ],
+  [
+   "Tish shifokori",
+   "Dushanba, 15:00",
+   "Jum",
+   ""
+  ],
+  [
+   "Maks",
+   "Ovozli xabar",
+   "Pay",
+   ""
+  ],
+  [
+   "Shimolga safar",
+   "Parom yettida",
+   "Pay",
+   ""
+  ],
+  [
+   "Olga",
+   "Sharfing topildi",
+   "Chor",
+   ""
+  ],
+  [
+   "Shaxmat",
+   "Yurish sendan",
+   "Chor",
+   ""
+  ],
+  [
+   "Saqlangan xabarlar",
+   "Bo‘yoq: RAL 7044",
+   "Sesh",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "Kvartira bizniki!"
+  ],
+  [
+   "Tom",
+   "Uchinchi qavat, lift yo‘q. Men nolishni boshlab yubordim."
+  ],
+  [
+   "me",
+   "Pianinoni kim ko‘taradi?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Tom ko‘tarmaydi."
+  ],
+  [
+   "me",
+   "Kalitlarni qachon olamiz?"
+  ],
+  [
+   "Mira",
+   "Ertaga o‘nda. Uy egasi pastda qoldirib ketadi."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "Yetib keldim. Eshik kod so‘rayapti."
+  ],
+  [
+   "*",
+   "Mira",
+   "Eshik kodi: 4417, keyin kalit belgisi."
+  ],
+  [
+   "Tom",
+   "Kirdim. Bo‘yoq va to‘g‘ri qaror hidi kelyapti."
+  ],
+  [
+   "me",
+   "Oshxona devorini o‘lchab ber, iltimos."
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "Javon 2,65."
+  ],
+  [
+   "Mira",
+   "Bo‘lmasam-chi."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "Elektrik payshanba kuni keladi, ertalab to‘qqiz bilan payshanba oqshomi orasida."
+  ],
+  [
+   "me",
+   "Kitob olib, o‘sha yerda o‘tiraman."
+  ],
+  [
+   "Tom",
+   "Ikkita ol."
+  ],
+  [
+   "me",
+   "Keldi. To‘rtta rozetka ishlayapti, bittasining o‘z fikri bor."
+  ],
+  [
+   "Mira",
+   "Qaysi birining?"
+  ],
+  [
+   "me",
+   "Muzlatkich orqasidagining."
+  ],
+  [
+   "Tom",
+   "Demak, hech kim bilmaydi."
+  ],
+  [
+   "Mira",
+   "Men bilaman."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "Mashina shanbaga buyurtma qilindi, ertalab sakkizga."
+  ],
+  [
+   "me",
+   "Ertalabki sakkiz — mish-mish."
+  ],
+  [
+   "Mira",
+   "Qutilar raqamlangan. Oshxona 1 dan 14 gacha."
+  ],
+  [
+   "Tom",
+   "15 da nima bor?"
+  ],
+  [
+   "Mira",
+   "15 haqida gapirmaymiz."
+  ],
+  [
+   "me",
+   "U shaqirlayapti."
+  ],
+  [
+   "Tom",
+   "Pianino opamnikida qoladi."
+  ],
+  [
+   "Mira",
+   "Shu chatdagi eng zo‘r xabar."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "Oxirgi quti ham tepada."
+  ],
+  [
+   "me",
+   "Chiroq tirikmi?"
+  ],
+  [
+   "Tom",
+   "Chiroq omon yetib keldi."
+  ],
+  [
+   "me",
+   "To‘xta, eshik kodi nima edi?"
+  ],
+  [
+   "Mira",
+   "Tepaga aylantir."
+  ]
+ ]
+}

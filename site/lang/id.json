@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram: klien Telegram untuk Mac dengan bar gulir yang tidak hilang",
+ "desc": "Bosogram adalah klien Telegram tidak resmi untuk Mac. Di chat, daftar, dan panel, bar gulir yang lebar selalu ada di layar dan bisa diseret. Masih dikembangkan.",
+ "h1": "Bar gulirnya tetap ada.",
+ "sub": "Bosogram adalah klien Telegram tidak resmi untuk Mac. Di setiap chat dan daftar yang panjang, bar gulirnya tetap di layar dan cukup lebar untuk dipegang.",
+ "status": "Masih dikembangkan. Belum bisa diunduh.",
+ "free": "Perangkat lunak bebas dan gratis, berlisensi {gpl}. Temukan kami di {gh}.",
+ "task": "Kode pintunya ada di suatu tempat di chat ini. Seret bar gulirnya.",
+ "found": "Ini dia: 4417.",
+ "mode": "Bar gulir",
+ "off": "Biasa",
+ "on": "Bosogram",
+ "demo_note": "Demo interaktif, bukan tangkapan layar",
+ "chat_title": "Apartemen baru",
+ "chat_sub": "Mira, Tom, kamu",
+ "search": "Cari",
+ "msg": "Pesan",
+ "list_label": "Daftar chat",
+ "conv_label": "Percakapan",
+ "w_h": "Tiga poin itu terlalu tipis",
+ "w_p": "Telegram untuk Mac menampilkan bar setebal 3 poin lalu menghilangkannya begitu kamu berhenti. Di chat, daftar, dan pengaturan, Bosogram menampilkan bar 8 poin, membiarkannya di situ, dan melebarkannya jadi 10 saat kursor mendekat.",
+ "bars": [
+  [
+   "3 pt",
+   "Telegram untuk Mac saat diam, lalu menghilang"
+  ],
+  [
+   "8 pt",
+   "Bosogram, saat diam"
+  ],
+  [
+   "10 pt",
+   "Bosogram, di bawah kursor"
+  ]
+ ],
+ "scale": "Diperbesar, proporsinya tepat",
+ "p_h": "Di mana pun masih ada lanjutan di bawah",
+ "p_p": "Termasuk di tempat-tempat yang barnya dimatikan oleh aplikasi aslinya.",
+ "places": [
+  [
+   "Chat",
+   "Daftar percakapan dan setiap percakapan di dalamnya."
+  ],
+  [
+   "Kolom pesan",
+   "Pesan panjang yang masih kamu ketik."
+  ],
+  [
+   "Draf",
+   "Pratinjau draf yang sudah diformat."
+  ],
+  [
+   "Keterangan",
+   "Teks panjang di bawah foto, video, dan story."
+  ],
+  [
+   "Pengaturan",
+   "Setiap halaman yang tidak muat di jendela."
+  ]
+ ],
+ "rule1": "Bar menumpang di tepi, jadi lebar teks tidak berkurang.",
+ "rule2": "Kalau semuanya muat, barnya tidak ada.",
+ "s_h": "Dua tahun meminta, dua jam bekerja",
+ "story": [
+  "Dua tahun lalu Telegram berhenti memperhatikan orang yang memakainya di komputer.",
+  "Keluhan menumpuk. Saya menulis ke semua orang yang bisa saya jangkau dan minta teman-teman meneruskannya. Saya juga menulis ke Pavel Durov. Satu pesan ke dia harganya 150 dolar, dan semuanya saya bayar. Tidak ada balasan.",
+  "Lalu datanglah suatu Sabtu malam, dan satu iPhone lagi hancur dibanting ke tembok. Saya perlu mencari sesuatu di Telegram, dan di ponsel itu artinya menyiksa jari, merusak mata, dan menjangkau entah ke mana di luar tepi layar.",
+  "Jadi saya duduk di depan Mac dan membuat versi saya sendiri. Saya beri bar gulir yang kelihatan dan bisa dipegang, lalu mulai membereskan bug.",
+  "Butuh dua jam."
+ ],
+ "asis": "Bosogram adalah perangkat lunak bebas berlisensi {gpl}. Disediakan apa adanya, tanpa jaminan apa pun.",
+ "q_h": "Sebelum kamu bertanya",
+ "qa": [
+  [
+   "Kapan bisa diunduh?",
+   "Belum sekarang. Versi pertamanya sedang disusun dan diperiksa. Unduhannya akan muncul di halaman ini."
+  ],
+  [
+   "Apakah ini Telegram?",
+   "Bukan. Ini aplikasi terpisah buatan {boso}. Aplikasi ini memakai Telegram API, dan kamu masuk dengan akun Telegram yang sudah kamu punya."
+  ],
+  [
+   "Apakah aplikasi yang biasa bisa tetap dipakai?",
+   "Bisa. Bosogram adalah aplikasi terpisah dan terpasang berdampingan."
+  ],
+  [
+   "Apakah kodenya terbuka?",
+   "Ya. Bosogram dibuat dari kode sumber Telegram for macOS yang sudah dipublikasikan dan tetap memakai lisensinya, {gpl}: kamu boleh memakai, mempelajari, mengubah, dan membagikannya. Situs ini dan ikonnya sudah ada di {gh}. Kode sumber aplikasinya akan muncul di sana bersama versi pertama."
+  ]
+ ],
+ "end": "Tidak ada yang sembunyi.",
+ "cats": "Dipersembahkan untuk tiga kucing tersayang.",
+ "legal": "Bosogram adalah aplikasi tidak resmi. Aplikasi ini memakai Telegram API dan merupakan bagian dari ekosistem Telegram, tetapi tidak dibuat atau didukung oleh Telegram.",
+ "privacy": "Situs ini tidak memasang cookie dan tidak menjalankan analitik.",
+ "made": "Dibuat oleh BOSO",
+ "lic": "Lisensi: GNU GPL v2",
+ "skip": "Langsung ke konten",
+ "lang_label": "Bahasa",
+ "days": [
+  "3 Maret",
+  "4 Maret",
+  "18 Maret",
+  "2 April",
+  "Hari ini"
+ ],
+ "chats": [
+  [
+   "Apartemen baru",
+   "Mira: Scroll ke atas.",
+   "14:20",
+   ""
+  ],
+  [
+   "Ayah",
+   "Telepon tukang ledeng dulu",
+   "13:02",
+   "2"
+  ],
+  [
+   "Klub buku",
+   "Bab sembilan sebelum Jumat",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Foto",
+   "11:15",
+   "1"
+  ],
+  [
+   "Lari hari Selasa",
+   "Jam enam kepagian",
+   "10:58",
+   ""
+  ],
+  [
+   "Studio",
+   "Filenya ada di folder",
+   "09:30",
+   ""
+  ],
+  [
+   "Leo",
+   "Makasih!",
+   "09:12",
+   ""
+  ],
+  [
+   "Tetangga",
+   "Ada paket di lantai tiga",
+   "Sab",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "Sampai ketemu di stasiun",
+   "Sab",
+   ""
+  ],
+  [
+   "Kebun",
+   "Pohon tinnya selamat",
+   "Jum",
+   ""
+  ],
+  [
+   "Dokter gigi",
+   "Senin, 15:00",
+   "Jum",
+   ""
+  ],
+  [
+   "Max",
+   "Pesan suara",
+   "Kam",
+   ""
+  ],
+  [
+   "Jalan ke utara",
+   "Feri jam tujuh",
+   "Kam",
+   ""
+  ],
+  [
+   "Olga",
+   "Syalmu ketemu",
+   "Rab",
+   ""
+  ],
+  [
+   "Catur",
+   "Giliranmu",
+   "Rab",
+   ""
+  ],
+  [
+   "Pesan Tersimpan",
+   "Cat: RAL 7044",
+   "Sel",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "Apartemennya dapat!"
+  ],
+  [
+   "Tom",
+   "Lantai tiga, tanpa lift. Aku sudah mulai mengeluh."
+  ],
+  [
+   "me",
+   "Siapa yang angkat pianonya?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Bukan Tom."
+  ],
+  [
+   "me",
+   "Kapan kita dapat kuncinya?"
+  ],
+  [
+   "Mira",
+   "Besok jam sepuluh. Nanti dititipkan pemiliknya di bawah."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "Aku sudah sampai. Pintunya minta kode."
+  ],
+  [
+   "*",
+   "Mira",
+   "Kode pintu: 4417, lalu tombol gambar kunci."
+  ],
+  [
+   "Tom",
+   "Sudah masuk. Baunya cat dan keputusan yang tepat."
+  ],
+  [
+   "me",
+   "Tolong ukur dinding dapur, ya."
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "Raknya 2,65."
+  ],
+  [
+   "Mira",
+   "Ya iyalah."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "Tukang listrik datang Kamis, antara jam sembilan pagi dan Kamis malam."
+  ],
+  [
+   "me",
+   "Aku tunggu di sana sambil bawa buku."
+  ],
+  [
+   "Tom",
+   "Bawa dua."
+  ],
+  [
+   "me",
+   "Dia sudah datang. Empat stopkontak nyala, satu punya pendapat sendiri."
+  ],
+  [
+   "Mira",
+   "Yang mana?"
+  ],
+  [
+   "me",
+   "Yang di belakang kulkas."
+  ],
+  [
+   "Tom",
+   "Berarti nggak akan ada yang tahu."
+  ],
+  [
+   "Mira",
+   "Aku tahu."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "Mobil boks sudah dipesan, Sabtu jam delapan pagi."
+  ],
+  [
+   "me",
+   "Jam delapan pagi itu cuma mitos."
+  ],
+  [
+   "Mira",
+   "Kardusnya sudah dinomori. Dapur 1 sampai 14."
+  ],
+  [
+   "Tom",
+   "Nomor 15 isinya apa?"
+  ],
+  [
+   "Mira",
+   "Kita nggak membahas nomor 15."
+  ],
+  [
+   "me",
+   "Kalau digoyang, bunyi."
+  ],
+  [
+   "Tom",
+   "Pianonya tetap di rumah kakakku."
+  ],
+  [
+   "Mira",
+   "Pesan terbaik di chat ini."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "Kardus terakhir sudah di atas."
+  ],
+  [
+   "me",
+   "Lampunya masih hidup?"
+  ],
+  [
+   "Tom",
+   "Lampunya selamat."
+  ],
+  [
+   "me",
+   "Eh, kode pintunya berapa ya tadi?"
+  ],
+  [
+   "Mira",
+   "Scroll ke atas."
+  ]
+ ]
+}

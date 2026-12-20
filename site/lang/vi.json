@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram: ứng dụng khách Telegram cho Mac với thanh cuộn luôn hiện",
+ "desc": "Bosogram là ứng dụng khách Telegram không chính thức cho Mac. Trong đoạn chat, danh sách và bảng, thanh cuộn rộng luôn ở trên màn hình và kéo được. Đang phát triển.",
+ "h1": "Thanh cuộn luôn ở đó.",
+ "sub": "Bosogram là ứng dụng khách Telegram không chính thức cho Mac. Đoạn chat hay danh sách dài nào cũng có thanh cuộn luôn hiện, đủ rộng để nắm lấy.",
+ "status": "Đang phát triển. Chưa có bản tải về.",
+ "free": "Phần mềm tự do và miễn phí, theo giấy phép {gpl}. Tìm chúng tôi trên {gh}.",
+ "task": "Mã cửa nằm đâu đó trong đoạn chat này. Kéo thanh cuộn đi.",
+ "found": "Đây rồi: 4417.",
+ "mode": "Thanh cuộn",
+ "off": "Thường",
+ "on": "Bosogram",
+ "demo_note": "Bản demo tương tác, không phải ảnh chụp màn hình",
+ "chat_title": "Nhà mới",
+ "chat_sub": "Mira, Tom, bạn",
+ "search": "Tìm kiếm",
+ "msg": "Tin nhắn",
+ "list_label": "Danh sách chat",
+ "conv_label": "Cuộc trò chuyện",
+ "w_h": "Ba point thì mảnh quá",
+ "w_p": "Telegram cho Mac vẽ thanh cuộn 3 point rồi làm nó mờ đi khi bạn dừng. Trong đoạn chat, danh sách và cài đặt, Bosogram vẽ thanh 8 point, để yên đó, và nới ra 10 khi con trỏ chạm tới.",
+ "bars": [
+  [
+   "3 pt",
+   "Telegram cho Mac khi đứng yên, rồi mờ dần"
+  ],
+  [
+   "8 pt",
+   "Bosogram, khi đứng yên"
+  ],
+  [
+   "10 pt",
+   "Bosogram, dưới con trỏ"
+  ]
+ ],
+ "scale": "Đã phóng to, đúng tỉ lệ",
+ "p_h": "Mọi nơi bên dưới vẫn còn nội dung",
+ "p_p": "Kể cả những chỗ ứng dụng gốc tắt thanh cuộn.",
+ "places": [
+  [
+   "Chat",
+   "Danh sách trò chuyện và từng cuộc trò chuyện trong đó."
+  ],
+  [
+   "Ô nhập tin nhắn",
+   "Tin nhắn dài, ngay cả khi bạn còn đang viết."
+  ],
+  [
+   "Bản nháp",
+   "Phần xem trước của bản nháp có định dạng."
+  ],
+  [
+   "Chú thích",
+   "Đoạn chữ dài dưới ảnh, video và tin."
+  ],
+  [
+   "Cài đặt",
+   "Mọi trang dài hơn cửa sổ."
+  ]
+ ],
+ "rule1": "Thanh cuộn nằm đè lên mép, nên chữ vẫn giữ nguyên bề rộng.",
+ "rule2": "Khi mọi thứ vừa khung thì không có thanh cuộn.",
+ "s_h": "Hai năm đề nghị, hai tiếng làm việc",
+ "story": [
+  "Hai năm trước, Telegram không còn để ý đến những người dùng nó trên máy tính.",
+  "Lời phàn nàn chất đống. Tôi viết cho tất cả những ai liên lạc được và nhờ bạn bè chuyển lời. Tôi viết cho cả Pavel Durov. Mỗi tin nhắn gửi ông ấy giá 150 đô la, và tin nào tôi cũng trả tiền. Không có hồi âm.",
+  "Rồi một tối thứ Bảy, lại thêm một chiếc iPhone vỡ tan vào tường. Tôi cần lục một thứ trong Telegram, mà trên điện thoại thì điều đó nghĩa là hành hạ ngón tay, hại mắt và với tới đâu đó ngoài mép màn hình.",
+  "Thế là tôi ngồi vào máy Mac và tự làm một bản của mình. Tôi cho nó một thanh cuộn nhìn thấy được, nắm được, rồi bắt tay vào xử lý lỗi.",
+  "Mất hai tiếng."
+ ],
+ "asis": "Bosogram là phần mềm tự do theo giấy phép {gpl}. Phần mềm được cung cấp nguyên trạng, không kèm bảo đảm nào.",
+ "q_h": "Trước khi bạn hỏi",
+ "qa": [
+  [
+   "Khi nào tải về được?",
+   "Chưa được. Bản đầu tiên đang được hoàn thiện và kiểm tra. Bản tải về sẽ xuất hiện trên trang này."
+  ],
+  [
+   "Đây có phải là Telegram không?",
+   "Không. Đây là ứng dụng riêng do {boso} làm. Ứng dụng dùng Telegram API, và bạn đăng nhập bằng tài khoản Telegram sẵn có."
+  ],
+  [
+   "Tôi giữ lại ứng dụng thông thường được không?",
+   "Được. Bosogram là ứng dụng riêng, nằm bên cạnh ứng dụng kia."
+  ],
+  [
+   "Mã nguồn có mở không?",
+   "Có. Bosogram dựa trên mã nguồn đã công bố của Telegram for macOS và giữ nguyên giấy phép, {gpl}: bạn được sử dụng, nghiên cứu, sửa đổi và chia sẻ. Trang web này và biểu tượng đã có trên {gh}. Mã nguồn của ứng dụng sẽ có ở đó cùng với bản đầu tiên."
+  ]
+ ],
+ "end": "Không có gì ẩn đi.",
+ "cats": "Dành tặng ba chú mèo yêu quý.",
+ "legal": "Bosogram là ứng dụng không chính thức. Ứng dụng dùng Telegram API và là một phần của hệ sinh thái Telegram, nhưng không do Telegram làm ra hay chứng thực.",
+ "privacy": "Trang web này không đặt cookie và không chạy công cụ phân tích.",
+ "made": "BOSO thực hiện",
+ "lic": "Giấy phép: GNU GPL v2",
+ "skip": "Chuyển đến nội dung",
+ "lang_label": "Ngôn ngữ",
+ "days": [
+  "3 tháng 3",
+  "4 tháng 3",
+  "18 tháng 3",
+  "2 tháng 4",
+  "Hôm nay"
+ ],
+ "chats": [
+  [
+   "Nhà mới",
+   "Mira: Cuộn lên đi.",
+   "14:20",
+   ""
+  ],
+  [
+   "Bố",
+   "Gọi thợ sửa ống nước trước đã",
+   "13:02",
+   "2"
+  ],
+  [
+   "Câu lạc bộ sách",
+   "Thứ Sáu xong chương chín nhé",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Ảnh",
+   "11:15",
+   "1"
+  ],
+  [
+   "Chạy bộ thứ Ba",
+   "Sáu giờ thì sớm quá",
+   "10:58",
+   ""
+  ],
+  [
+   "Studio",
+   "File ở trong thư mục rồi",
+   "09:30",
+   ""
+  ],
+  [
+   "Leo",
+   "Cảm ơn nhé!",
+   "09:12",
+   ""
+  ],
+  [
+   "Hàng xóm",
+   "Có bưu kiện ở tầng ba",
+   "T7",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "Gặp nhau ở ga nhé",
+   "T7",
+   ""
+  ],
+  [
+   "Khu vườn",
+   "Cây sung sống rồi",
+   "T6",
+   ""
+  ],
+  [
+   "Nha sĩ",
+   "Thứ Hai, 15:00",
+   "T6",
+   ""
+  ],
+  [
+   "Max",
+   "Tin nhắn thoại",
+   "T5",
+   ""
+  ],
+  [
+   "Chuyến đi miền Bắc",
+   "Phà lúc bảy giờ",
+   "T5",
+   ""
+  ],
+  [
+   "Olga",
+   "Tìm thấy khăn của cậu rồi",
+   "T4",
+   ""
+  ],
+  [
+   "Cờ vua",
+   "Đến lượt cậu",
+   "T4",
+   ""
+  ],
+  [
+   "Tin nhắn đã lưu",
+   "Sơn: RAL 7044",
+   "T3",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "Chốt được nhà rồi!"
+  ],
+  [
+   "Tom",
+   "Tầng ba, không thang máy. Tớ bắt đầu than rồi đây."
+  ],
+  [
+   "me",
+   "Ai khiêng đàn piano?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Không phải Tom."
+  ],
+  [
+   "me",
+   "Bao giờ mình nhận chìa khóa?"
+  ],
+  [
+   "Mira",
+   "Mười giờ sáng mai. Chủ nhà sẽ để ở dưới nhà."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "Tớ đến rồi. Cửa đòi mã."
+  ],
+  [
+   "*",
+   "Mira",
+   "Mã cửa: 4417, rồi bấm hình chìa khóa."
+  ],
+  [
+   "Tom",
+   "Vào rồi. Thơm mùi sơn và mùi quyết định đúng đắn."
+  ],
+  [
+   "me",
+   "Đo giúp bức tường bếp nhé."
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "Cái kệ dài 2,65."
+  ],
+  [
+   "Mira",
+   "Biết ngay mà."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "Thợ điện đến thứ Năm, từ chín giờ sáng đến tối thứ Năm."
+  ],
+  [
+   "me",
+   "Tớ sẽ mang sách đến ngồi chờ."
+  ],
+  [
+   "Tom",
+   "Mang hai cuốn đi."
+  ],
+  [
+   "me",
+   "Thợ đến rồi. Bốn ổ cắm chạy tốt, một ổ có chính kiến riêng."
+  ],
+  [
+   "Mira",
+   "Ổ nào?"
+  ],
+  [
+   "me",
+   "Ổ sau tủ lạnh."
+  ],
+  [
+   "Tom",
+   "Vậy là sẽ chẳng ai biết."
+  ],
+  [
+   "Mira",
+   "Tớ biết."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "Đặt xe tải rồi, tám giờ sáng thứ Bảy."
+  ],
+  [
+   "me",
+   "Tám giờ sáng chỉ là tin đồn."
+  ],
+  [
+   "Mira",
+   "Thùng đánh số cả rồi. Đồ bếp từ 1 đến 14."
+  ],
+  [
+   "Tom",
+   "Thùng 15 có gì?"
+  ],
+  [
+   "Mira",
+   "Mình không nói về thùng 15."
+  ],
+  [
+   "me",
+   "Nó kêu lọc xọc."
+  ],
+  [
+   "Tom",
+   "Đàn piano ở lại nhà chị tớ."
+  ],
+  [
+   "Mira",
+   "Tin nhắn hay nhất trong nhóm này."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "Thùng cuối cùng lên đến nơi rồi."
+  ],
+  [
+   "me",
+   "Cái đèn còn sống không?"
+  ],
+  [
+   "Tom",
+   "Đèn qua khỏi rồi."
+  ],
+  [
+   "me",
+   "Khoan, mã cửa là gì ấy nhỉ?"
+  ],
+  [
+   "Mira",
+   "Cuộn lên đi."
+  ]
+ ]
+}

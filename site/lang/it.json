@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram: client Telegram per Mac con barre di scorrimento che restano",
+ "desc": "Bosogram è un client Telegram non ufficiale per Mac. Chat, elenchi e pannelli tengono sullo schermo una barra di scorrimento larga, da trascinare. In sviluppo.",
+ "h1": "La barra resta lì.",
+ "sub": "Bosogram è un client Telegram non ufficiale per Mac. Ogni chat e ogni elenco lungo tiene sullo schermo una barra di scorrimento abbastanza larga da afferrare.",
+ "status": "In sviluppo. Non si può ancora scaricare.",
+ "free": "Software libero e gratuito, con licenza {gpl}. Siamo su {gh}.",
+ "task": "Il codice del portone è da qualche parte in questa chat. Trascina la barra.",
+ "found": "Eccolo: 4417.",
+ "mode": "Barre di scorrimento",
+ "off": "Solite",
+ "on": "Bosogram",
+ "demo_note": "Demo interattiva, non uno screenshot",
+ "chat_title": "Casa nuova",
+ "chat_sub": "Mira, Tom, tu",
+ "search": "Cerca",
+ "msg": "Messaggio",
+ "list_label": "Elenco delle chat",
+ "conv_label": "Conversazione",
+ "w_h": "Tre punti erano troppo pochi",
+ "w_p": "Telegram per Mac disegna una barra di 3 punti e la fa svanire appena ti fermi. In chat, elenchi e impostazioni Bosogram la disegna di 8 punti, la lascia dov’è e la allarga a 10 quando arriva il puntatore.",
+ "bars": [
+  [
+   "3 pt",
+   "Telegram per Mac a riposo, poi svanisce"
+  ],
+  [
+   "8 pt",
+   "Bosogram a riposo"
+  ],
+  [
+   "10 pt",
+   "Bosogram sotto il puntatore"
+  ]
+ ],
+ "scale": "Ingrandito, proporzioni esatte",
+ "p_h": "Ovunque ci sia altro più in basso",
+ "p_p": "Anche nei punti in cui l’app originale disattiva la propria barra.",
+ "places": [
+  [
+   "Chat",
+   "L’elenco delle conversazioni e ogni conversazione che contiene."
+  ],
+  [
+   "Campo del messaggio",
+   "I messaggi lunghi, mentre li stai ancora scrivendo."
+  ],
+  [
+   "Bozze",
+   "L’anteprima di una bozza formattata."
+  ],
+  [
+   "Didascalie",
+   "I testi lunghi sotto foto, video e storie."
+  ],
+  [
+   "Impostazioni",
+   "Ogni pagina che non sta nella finestra."
+  ]
+ ],
+ "rule1": "La barra sta sopra il bordo, quindi il testo mantiene tutta la sua larghezza.",
+ "rule2": "Quando ci sta tutto, la barra non c’è.",
+ "s_h": "Due anni di richieste, due ore di lavoro",
+ "story": [
+  "Due anni fa Telegram ha smesso di accorgersi di chi lo usa al computer.",
+  "Le lamentele si accumulavano. Ho scritto a chiunque riuscissi a raggiungere e ho chiesto agli amici di passare parola. Ho scritto anche a Pavel Durov. Un messaggio a lui costa 150 dollari, e li ho pagati tutte le volte. Nessuna risposta.",
+  "Poi è arrivato un sabato sera, con l’ennesimo iPhone rotto contro il muro. Dovevo recuperare una cosa da Telegram, e su un telefono vuol dire spaccarsi le dita, rovinarsi gli occhi e allungarsi da qualche parte oltre il bordo dello schermo.",
+  "Così ho acceso il Mac e ho fatto la mia versione. Ci ho messo una barra di scorrimento che si vede e si afferra, e ho cominciato a sistemare i bug.",
+  "Ci sono volute due ore."
+ ],
+ "asis": "Bosogram è software libero con licenza {gpl}. È fornito così com’è, senza alcuna garanzia.",
+ "q_h": "Prima che tu lo chieda",
+ "qa": [
+  [
+   "Quando potrò scaricarlo?",
+   "Non ancora. La prima build è in preparazione e in fase di verifica. Il download comparirà in questa pagina."
+  ],
+  [
+   "È Telegram?",
+   "No. È un’app separata, realizzata da {boso}. Usa la Telegram API e si accede con l’account Telegram che hai già."
+  ],
+  [
+   "Posso tenere l’app normale?",
+   "Sì. Bosogram è un’app separata e le sta accanto."
+  ],
+  [
+   "Il codice è aperto?",
+   "Sì. Bosogram si basa sul codice sorgente pubblicato di Telegram for macOS e ne mantiene la licenza, la {gpl}: puoi usarlo, studiarlo, modificarlo e condividerlo. Questo sito e l’icona sono già su {gh}. Il codice sorgente dell’app arriverà lì insieme alla prima build."
+  ]
+ ],
+ "end": "Niente si nasconde.",
+ "cats": "Dedicato a tre amatissimi gatti.",
+ "legal": "Bosogram è un’app non ufficiale. Usa la Telegram API e fa parte dell’ecosistema Telegram, ma non è realizzata né approvata da Telegram.",
+ "privacy": "Questo sito non usa cookie né strumenti di analisi.",
+ "made": "Fatto da BOSO",
+ "lic": "Licenza: GNU GPL v2",
+ "skip": "Vai al contenuto",
+ "lang_label": "Lingua",
+ "days": [
+  "3 marzo",
+  "4 marzo",
+  "18 marzo",
+  "2 aprile",
+  "Oggi"
+ ],
+ "chats": [
+  [
+   "Casa nuova",
+   "Mira: Scorri in su.",
+   "14:20",
+   ""
+  ],
+  [
+   "Papà",
+   "Prima chiama l’idraulico",
+   "13:02",
+   "2"
+  ],
+  [
+   "Gruppo di lettura",
+   "Capitolo nove entro venerdì",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Foto",
+   "11:15",
+   "1"
+  ],
+  [
+   "Corsa del martedì",
+   "Le sei è troppo presto",
+   "10:58",
+   ""
+  ],
+  [
+   "Studio",
+   "I file sono nella cartella",
+   "09:30",
+   ""
+  ],
+  [
+   "Leo",
+   "Grazie!",
+   "09:12",
+   ""
+  ],
+  [
+   "Vicini",
+   "C’è un pacco al terzo piano",
+   "sab",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "Ci vediamo in stazione",
+   "sab",
+   ""
+  ],
+  [
+   "Giardino",
+   "Il fico è sopravvissuto",
+   "ven",
+   ""
+  ],
+  [
+   "Dentista",
+   "Lunedì, 15:00",
+   "ven",
+   ""
+  ],
+  [
+   "Max",
+   "Messaggio vocale",
+   "gio",
+   ""
+  ],
+  [
+   "Viaggio al nord",
+   "Traghetto alle sette",
+   "gio",
+   ""
+  ],
+  [
+   "Olga",
+   "Ho trovato la tua sciarpa",
+   "mer",
+   ""
+  ],
+  [
+   "Scacchi",
+   "Tocca a te",
+   "mer",
+   ""
+  ],
+  [
+   "Messaggi salvati",
+   "Vernice: RAL 7044",
+   "mar",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "La casa è nostra!"
+  ],
+  [
+   "Tom",
+   "Terzo piano senza ascensore. Ho già cominciato a lamentarmi."
+  ],
+  [
+   "me",
+   "Chi porta su il pianoforte?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Tom no."
+  ],
+  [
+   "me",
+   "Quando ci danno le chiavi?"
+  ],
+  [
+   "Mira",
+   "Domani alle dieci. Il proprietario le lascia giù."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "Sono qui. Il portone vuole un codice."
+  ],
+  [
+   "*",
+   "Mira",
+   "Codice del portone: 4417, poi il tasto con la chiave."
+  ],
+  [
+   "Tom",
+   "Entrato. C’è odore di vernice e di decisioni giuste."
+  ],
+  [
+   "me",
+   "Misuri la parete della cucina, per favore?"
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "La mensola è 2,65."
+  ],
+  [
+   "Mira",
+   "Ovviamente."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "L’elettricista viene giovedì, tra le nove e giovedì sera."
+  ],
+  [
+   "me",
+   "Lo aspetto lì con un libro."
+  ],
+  [
+   "Tom",
+   "Portane due."
+  ],
+  [
+   "me",
+   "È venuto. Quattro prese funzionano, una ha le sue idee."
+  ],
+  [
+   "Mira",
+   "Quale?"
+  ],
+  [
+   "me",
+   "Quella dietro il frigo."
+  ],
+  [
+   "Tom",
+   "Allora non lo saprà mai nessuno."
+  ],
+  [
+   "Mira",
+   "Lo saprò io."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "Il furgone è prenotato per sabato, alle otto di mattina."
+  ],
+  [
+   "me",
+   "Le otto sono solo una voce di corridoio."
+  ],
+  [
+   "Mira",
+   "Gli scatoloni sono numerati. La cucina va dall’1 al 14."
+  ],
+  [
+   "Tom",
+   "E nel 15 cosa c’è?"
+  ],
+  [
+   "Mira",
+   "Del 15 non si parla."
+  ],
+  [
+   "me",
+   "Dentro c’è qualcosa che balla."
+  ],
+  [
+   "Tom",
+   "Il pianoforte resta da mia sorella."
+  ],
+  [
+   "Mira",
+   "Il miglior messaggio di questa chat."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "L’ultimo scatolone è su."
+  ],
+  [
+   "me",
+   "La lampada è viva?"
+  ],
+  [
+   "Tom",
+   "La lampada ce l’ha fatta."
+  ],
+  [
+   "me",
+   "Aspetta, qual era il codice del portone?"
+  ],
+  [
+   "Mira",
+   "Scorri in su."
+  ]
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram: Telegram-client voor de Mac met schuifbalken die blijven",
+ "desc": "Bosogram is een onofficiële Telegram-client voor de Mac. Chats, lijsten en panelen houden een brede schuifbalk in beeld, en die kun je verslepen. In ontwikkeling.",
+ "h1": "De schuifbalk blijft.",
+ "sub": "Bosogram is een onofficiële Telegram-client voor de Mac. Elke lange chat en lijst houdt een schuifbalk in beeld die breed genoeg is om vast te pakken.",
+ "status": "In ontwikkeling. Nog niet te downloaden.",
+ "free": "Vrije en gratis software onder de {gpl}. Je vindt ons op {gh}.",
+ "task": "Ergens in deze chat staat de deurcode. Versleep de balk.",
+ "found": "Daar is hij: 4417.",
+ "mode": "Schuifbalken",
+ "off": "Gewoon",
+ "on": "Bosogram",
+ "demo_note": "Interactieve demo, geen schermafbeelding",
+ "chat_title": "Nieuw appartement",
+ "chat_sub": "Mira, Tom, jij",
+ "search": "Zoeken",
+ "msg": "Bericht",
+ "list_label": "Chatlijst",
+ "conv_label": "Gesprek",
+ "w_h": "Drie punten was te dun",
+ "w_p": "Telegram voor de Mac tekent een balk van 3 punten en laat die vervagen zodra je stopt. In chats, lijsten en instellingen tekent Bosogram er een van 8 punten, laat die staan en verbreedt hem naar 10 als de aanwijzer erbij komt.",
+ "bars": [
+  [
+   "3 pt",
+   "Telegram voor de Mac in rust, daarna vervaagt hij"
+  ],
+  [
+   "8 pt",
+   "Bosogram in rust"
+  ],
+  [
+   "10 pt",
+   "Bosogram onder de aanwijzer"
+  ]
+ ],
+ "scale": "Vergroot, verhoudingen exact",
+ "p_h": "Overal waar het verder naar beneden gaat",
+ "p_p": "Ook op de plekken waar de originele app de balk uitzet.",
+ "places": [
+  [
+   "Gesprekken",
+   "De chatlijst en elke chat daarin."
+  ],
+  [
+   "Berichtveld",
+   "Lange berichten, terwijl je ze nog aan het typen bent."
+  ],
+  [
+   "Concepten",
+   "De voorvertoning van een opgemaakt concept."
+  ],
+  [
+   "Bijschriften",
+   "Lange teksten onder foto’s, video’s en verhalen."
+  ],
+  [
+   "Instellingen",
+   "Elke pagina die niet in het venster past."
+  ]
+ ],
+ "rule1": "De balk ligt over de rand, dus de tekst houdt zijn volle breedte.",
+ "rule2": "Past alles in beeld, dan is er geen balk.",
+ "s_h": "Twee jaar vragen, twee uur werk",
+ "story": [
+  "Twee jaar geleden hield Telegram op de mensen te zien die het op een computer gebruiken.",
+  "De klachten stapelden zich op. Ik schreef iedereen die ik kon bereiken en vroeg vrienden het door te geven. Ook Pavel Durov heb ik geschreven. Een bericht aan hem kost 150 dollar, en ik heb ze allemaal betaald. Er kwam niets terug.",
+  "Toen kwam er een zaterdagavond en weer een iPhone die tegen de muur kapotging. Ik moest iets opzoeken in Telegram, en op een telefoon betekent dat je vingers slopen, je ogen verpesten en ergens voorbij de rand van het scherm reiken.",
+  "Dus ging ik achter de Mac zitten en bouwde mijn eigen versie. Die kreeg een schuifbalk die je kunt zien en vastpakken, en daarna begon ik aan de bugs.",
+  "Het kostte twee uur."
+ ],
+ "asis": "Bosogram is vrije software onder de {gpl}. De app wordt geleverd zoals hij is, zonder enige garantie.",
+ "q_h": "Voor je het vraagt",
+ "qa": [
+  [
+   "Wanneer kan ik het downloaden?",
+   "Nog niet. De eerste build wordt nu samengesteld en gecontroleerd. De download verschijnt op deze pagina."
+  ],
+  [
+   "Is dit Telegram?",
+   "Nee. Het is een aparte app, gemaakt door {boso}. Hij gebruikt de Telegram API en je logt in met het Telegram-account dat je al hebt."
+  ],
+  [
+   "Kan ik de gewone app houden?",
+   "Ja. Bosogram is een aparte app en staat er gewoon naast."
+  ],
+  [
+   "Is de code open?",
+   "Ja. Bosogram is gebaseerd op de gepubliceerde broncode van Telegram for macOS en houdt dezelfde licentie, de {gpl}: je mag de app gebruiken, bestuderen, aanpassen en delen. Deze site en het icoon staan al op {gh}. De broncode van de app verschijnt daar samen met de eerste build."
+  ]
+ ],
+ "end": "Niets verstopt zich.",
+ "cats": "Opgedragen aan drie geliefde katten.",
+ "legal": "Bosogram is een onofficiële app. Hij gebruikt de Telegram API en maakt deel uit van het Telegram-ecosysteem, maar is niet gemaakt of goedgekeurd door Telegram.",
+ "privacy": "Deze site plaatst geen cookies en gebruikt geen analysesoftware.",
+ "made": "Gemaakt door BOSO",
+ "lic": "Licentie: GNU GPL v2",
+ "skip": "Naar de inhoud",
+ "lang_label": "Taal",
+ "days": [
+  "3 maart",
+  "4 maart",
+  "18 maart",
+  "2 april",
+  "Vandaag"
+ ],
+ "chats": [
+  [
+   "Nieuw appartement",
+   "Mira: Scrol omhoog.",
+   "14:20",
+   ""
+  ],
+  [
+   "Pap",
+   "Bel eerst de loodgieter",
+   "13:02",
+   "2"
+  ],
+  [
+   "Boekenclub",
+   "Hoofdstuk negen voor vrijdag",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Foto",
+   "11:15",
+   "1"
+  ],
+  [
+   "Hardlopen op dinsdag",
+   "Zes uur is te vroeg",
+   "10:58",
+   ""
+  ],
+  [
+   "Studio",
+   "De bestanden staan in de map",
+   "09:30",
+   ""
+  ],
+  [
+   "Leo",
+   "Dankjewel!",
+   "09:12",
+   ""
+  ],
+  [
+   "Buren",
+   "Pakketje op de derde verdieping",
+   "za",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "Ik zie je op het station",
+   "za",
+   ""
+  ],
+  [
+   "Tuin",
+   "De vijgenboom heeft het overleefd",
+   "vr",
+   ""
+  ],
+  [
+   "Tandarts",
+   "Maandag, 15:00",
+   "vr",
+   ""
+  ],
+  [
+   "Max",
+   "Spraakbericht",
+   "do",
+   ""
+  ],
+  [
+   "Naar het noorden",
+   "Veerboot om zeven uur",
+   "do",
+   ""
+  ],
+  [
+   "Olga",
+   "Ik heb je sjaal gevonden",
+   "wo",
+   ""
+  ],
+  [
+   "Schaken",
+   "Jij bent aan zet",
+   "wo",
+   ""
+  ],
+  [
+   "Opgeslagen berichten",
+   "Verf: RAL 7044",
+   "di",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "We hebben het appartement!"
+  ],
+  [
+   "Tom",
+   "Derde verdieping, geen lift. Ik ben alvast begonnen met klagen."
+  ],
+  [
+   "me",
+   "Wie draagt de piano?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Tom niet."
+  ],
+  [
+   "me",
+   "Wanneer krijgen we de sleutels?"
+  ],
+  [
+   "Mira",
+   "Morgen om tien uur. De eigenaar legt ze beneden neer."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "Ik ben er. De deur wil een code."
+  ],
+  [
+   "*",
+   "Mira",
+   "Deurcode: 4417, dan de toets met het sleuteltje."
+  ],
+  [
+   "Tom",
+   "Binnen. Het ruikt naar verf en goede beslissingen."
+  ],
+  [
+   "me",
+   "Meet jij de keukenmuur even op?"
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "De plank is 2,65."
+  ],
+  [
+   "Mira",
+   "Uiteraard."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "De elektricien komt donderdag, tussen negen uur en donderdagavond."
+  ],
+  [
+   "me",
+   "Ik ga er wel zitten met een boek."
+  ],
+  [
+   "Tom",
+   "Neem er twee mee."
+  ],
+  [
+   "me",
+   "Hij is geweest. Vier stopcontacten doen het, eentje heeft een eigen mening."
+  ],
+  [
+   "Mira",
+   "Welke?"
+  ],
+  [
+   "me",
+   "Die achter de koelkast."
+  ],
+  [
+   "Tom",
+   "Dan komt niemand er ooit achter."
+  ],
+  [
+   "Mira",
+   "Ik weet het."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "Het busje is geregeld: zaterdag, acht uur ’s ochtends."
+  ],
+  [
+   "me",
+   "Acht uur is een gerucht."
+  ],
+  [
+   "Mira",
+   "De dozen zijn genummerd. Keuken is 1 tot en met 14."
+  ],
+  [
+   "Tom",
+   "Wat zit er in 15?"
+  ],
+  [
+   "Mira",
+   "Over 15 hebben we het niet."
+  ],
+  [
+   "me",
+   "Hij rammelt."
+  ],
+  [
+   "Tom",
+   "De piano blijft bij mijn zus."
+  ],
+  [
+   "Mira",
+   "Beste bericht in deze chat."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "De laatste doos is boven."
+  ],
+  [
+   "me",
+   "Leeft de lamp nog?"
+  ],
+  [
+   "Tom",
+   "De lamp heeft het gehaald."
+  ],
+  [
+   "me",
+   "Wacht, wat was de deurcode ook alweer?"
+  ],
+  [
+   "Mira",
+   "Scrol omhoog."
+  ]
+ ]
+}

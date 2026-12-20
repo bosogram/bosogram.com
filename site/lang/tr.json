@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram: Mac için sarma çubuğu kaybolmayan Telegram istemcisi",
+ "desc": "Bosogram, Mac için resmî olmayan bir Telegram istemcisi. Sohbetlerde, listelerde ve panellerde geniş bir sarma çubuğu hep ekranda durur ve sürüklenebilir. Geliştiriliyor.",
+ "h1": "Çubuk hep yerinde.",
+ "sub": "Bosogram, Mac için resmî olmayan bir Telegram istemcisi. Her uzun sohbette ve listede, rahatça tutulacak genişlikte bir sarma çubuğu ekranda kalır.",
+ "status": "Geliştiriliyor. Henüz indirilemiyor.",
+ "free": "Ücretsiz ve özgür yazılım, {gpl} lisansıyla. Bizi {gh} üzerinde bulabilirsiniz.",
+ "task": "Kapı kodu bu sohbette bir yerde. Çubuğu sürükleyin.",
+ "found": "İşte burada: 4417.",
+ "mode": "Çubuklar",
+ "off": "Normal",
+ "on": "Bosogram",
+ "demo_note": "Ekran görüntüsü değil, çalışan demo",
+ "chat_title": "Yeni ev",
+ "chat_sub": "Mira, Tom, siz",
+ "search": "Ara",
+ "msg": "Mesaj",
+ "list_label": "Sohbet listesi",
+ "conv_label": "Sohbet",
+ "w_h": "Üç punto fazla inceydi",
+ "w_p": "Mac için Telegram 3 puntoluk bir çubuk çizer, durduğunuzda da onu gizler. Bosogram sohbetlerde, listelerde ve ayarlarda 8 puntoluk bir çubuk çizer, onu yerinde bırakır ve imleç gelince 10 puntoya genişletir.",
+ "bars": [
+  [
+   "3 pt",
+   "Mac için Telegram, dururken; sonra kaybolur"
+  ],
+  [
+   "8 pt",
+   "Bosogram, dururken"
+  ],
+  [
+   "10 pt",
+   "Bosogram, imleç üzerindeyken"
+  ]
+ ],
+ "scale": "Büyütülmüş, oranlar birebir",
+ "p_h": "Aşağıda devamı olan her yerde",
+ "p_p": "Asıl uygulamanın çubuğunu kapattığı yerler dahil.",
+ "places": [
+  [
+   "Sohbetler",
+   "Sohbet listesi ve içindeki her sohbet."
+  ],
+  [
+   "Mesaj alanı",
+   "Uzun mesajlar, siz daha yazarken."
+  ],
+  [
+   "Taslaklar",
+   "Biçimlendirilmiş taslağın önizlemesi."
+  ],
+  [
+   "Açıklamalar",
+   "Fotoğraf, video ve hikâyelerin altındaki uzun metinler."
+  ],
+  [
+   "Ayarlar",
+   "Pencereye sığmayan her sayfa."
+  ]
+ ],
+ "rule1": "Çubuk kenarın üzerinde durur, metin daralmaz.",
+ "rule2": "Her şey sığıyorsa çubuk da yok.",
+ "s_h": "İki yıl rica, iki saat iş",
+ "story": [
+  "İki yıl önce Telegram, bilgisayar başındaki kullanıcılarını görmez oldu.",
+  "Şikâyetler birikti. Ulaşabildiğim herkese yazdım, arkadaşlarımdan da iletmelerini rica ettim. Pavel Durov’a da yazdım. Ona bir mesaj 150 dolar, her birinin parasını ödedim. Hiç yanıt gelmedi.",
+  "Sonra bir cumartesi akşamı, duvarda parçalanan bir iPhone daha. Telegram’dan bir şey bulup çıkarmam gerekiyordu. Telefonda bunun anlamı parmakları mahvetmek, gözleri bozmak ve ekranın kenarından öteye, bir yerlere uzanmak.",
+  "Ben de Mac’in başına oturup kendi sürümümü yaptım. Görünen ve tutulabilen bir sarma çubuğu koydum, sonra hatalara giriştim.",
+  "İki saat sürdü."
+ ],
+ "asis": "Bosogram, {gpl} lisanslı özgür bir yazılımdır. Olduğu gibi, hiçbir garanti verilmeden sunulur.",
+ "q_h": "Siz sormadan",
+ "qa": [
+  [
+   "Ne zaman indirebilirim?",
+   "Henüz değil. İlk sürüm şu anda hazırlanıyor ve sınanıyor. İndirme bağlantısı bu sayfada yayımlanacak."
+  ],
+  [
+   "Bu Telegram mı?",
+   "Hayır. {boso} tarafından geliştirilen ayrı bir uygulama. Telegram API’yi kullanır, mevcut Telegram hesabınızla giriş yaparsınız."
+  ],
+  [
+   "Normal uygulama kalabilir mi?",
+   "Evet. Bosogram ayrı bir uygulamadır, onun yanında durur."
+  ],
+  [
+   "Kodu açık mı?",
+   "Evet. Bosogram, Telegram for macOS uygulamasının yayımlanmış kaynak koduna dayanır ve lisansını korur: {gpl}. Kullanabilir, inceleyebilir, değiştirebilir ve paylaşabilirsiniz. Bu site ve simge şimdiden {gh} üzerinde. Uygulamanın kaynak kodu da ilk sürümle birlikte orada olacak."
+  ]
+ ],
+ "end": "Hiçbir şey gizlenmez.",
+ "cats": "Üç sevgili kediye ithaf edilmiştir.",
+ "legal": "Bosogram resmî olmayan bir uygulamadır. Telegram API’yi kullanır ve Telegram ekosisteminin bir parçasıdır, ancak Telegram tarafından geliştirilmemiş ve onaylanmamıştır.",
+ "privacy": "Bu site çerez kullanmaz, analiz aracı çalıştırmaz.",
+ "made": "BOSO yapımı",
+ "lic": "Lisans: GNU GPL v2",
+ "skip": "İçeriğe geç",
+ "lang_label": "Dil",
+ "days": [
+  "3 Mart",
+  "4 Mart",
+  "18 Mart",
+  "2 Nisan",
+  "Bugün"
+ ],
+ "chats": [
+  [
+   "Yeni ev",
+   "Mira: Yukarı kaydır.",
+   "14:20",
+   ""
+  ],
+  [
+   "Babam",
+   "Önce tesisatçıyı ara",
+   "13:02",
+   "2"
+  ],
+  [
+   "Kitap kulübü",
+   "Cumaya kadar dokuzuncu bölüm",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Fotoğraf",
+   "11:15",
+   "1"
+  ],
+  [
+   "Salı koşusu",
+   "Altı çok erken",
+   "10:58",
+   ""
+  ],
+  [
+   "Stüdyo",
+   "Dosyalar klasörde",
+   "09:30",
+   ""
+  ],
+  [
+   "Leo",
+   "Teşekkürler!",
+   "09:12",
+   ""
+  ],
+  [
+   "Komşular",
+   "Üçüncü katta kargo var",
+   "Cmt",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "Garda görüşürüz",
+   "Cmt",
+   ""
+  ],
+  [
+   "Bahçe",
+   "İncir kışı atlattı",
+   "Cum",
+   ""
+  ],
+  [
+   "Dişçi",
+   "Pazartesi, 15:00",
+   "Cum",
+   ""
+  ],
+  [
+   "Max",
+   "Sesli mesaj",
+   "Per",
+   ""
+  ],
+  [
+   "Kuzey gezisi",
+   "Feribot yedide",
+   "Per",
+   ""
+  ],
+  [
+   "Olga",
+   "Atkını buldum",
+   "Çar",
+   ""
+  ],
+  [
+   "Satranç",
+   "Hamle sende",
+   "Çar",
+   ""
+  ],
+  [
+   "Kayıtlı Mesajlar",
+   "Boya: RAL 7044",
+   "Sal",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "Evi tuttuk!"
+  ],
+  [
+   "Tom",
+   "Üçüncü kat, asansör yok. Ben söylenmeye başladım bile."
+  ],
+  [
+   "me",
+   "Piyanoyu kim taşıyor?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Tom taşımıyor."
+  ],
+  [
+   "me",
+   "Anahtarları ne zaman alıyoruz?"
+  ],
+  [
+   "Mira",
+   "Yarın onda. Ev sahibi aşağıya bırakacak."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "Geldim. Kapı kod istiyor."
+  ],
+  [
+   "*",
+   "Mira",
+   "Kapı kodu: 4417, sonra anahtar işareti."
+  ],
+  [
+   "Tom",
+   "Girdim. İçerisi boya ve doğru karar kokuyor."
+  ],
+  [
+   "me",
+   "Mutfak duvarını ölçer misin?"
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "Raf 2,65."
+  ],
+  [
+   "Mira",
+   "Tabii ki öyle."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "Elektrikçi perşembe geliyor, sabah dokuz ile perşembe akşamı arası."
+  ],
+  [
+   "me",
+   "Kitabımı alır, beklerim."
+  ],
+  [
+   "Tom",
+   "İki tane al."
+  ],
+  [
+   "me",
+   "Geldi. Dört priz çalışıyor, birinin kendi fikirleri var."
+  ],
+  [
+   "Mira",
+   "Hangisinin?"
+  ],
+  [
+   "me",
+   "Buzdolabının arkasındakinin."
+  ],
+  [
+   "Tom",
+   "O zaman kimse bilmeyecek."
+  ],
+  [
+   "Mira",
+   "Ben bileceğim."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "Kamyonet cumartesiye ayarlandı, sabah sekiz."
+  ],
+  [
+   "me",
+   "Sabahın sekizi şehir efsanesi."
+  ],
+  [
+   "Mira",
+   "Koliler numaralı. Mutfak 1’den 14’e kadar."
+  ],
+  [
+   "Tom",
+   "15’te ne var?"
+  ],
+  [
+   "Mira",
+   "15 hakkında konuşmuyoruz."
+  ],
+  [
+   "me",
+   "Tıngırdıyor."
+  ],
+  [
+   "Tom",
+   "Piyano ablamda kalıyor."
+  ],
+  [
+   "Mira",
+   "Bu sohbetteki en güzel mesaj."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "Son koli de yukarıda."
+  ],
+  [
+   "me",
+   "Lamba yaşıyor mu?"
+  ],
+  [
+   "Tom",
+   "Lamba atlattı."
+  ],
+  [
+   "me",
+   "Bir dakika, kapı kodu neydi?"
+  ],
+  [
+   "Mira",
+   "Yukarı kaydır."
+  ]
+ ]
+}

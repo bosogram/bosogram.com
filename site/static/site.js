@@ -57,6 +57,11 @@
     requestAnimationFrame(step);
   }
 
+  // Меню языков: закрыть щелчком мимо или клавишей Esc
+  const langs = document.querySelector('.langs');
+  addEventListener('click', ev => { if (!langs.contains(ev.target)) langs.open = false; });
+  addEventListener('keydown', ev => { if (ev.key === 'Escape' && langs.open) { langs.open = false; langs.querySelector('summary').focus(); } });
+
   for (const b of document.querySelectorAll('.seg button')) b.addEventListener('click', () => {
     win.dataset.mode = b.dataset.set;
     for (const x of document.querySelectorAll('.seg button')) x.setAttribute('aria-pressed', x === b);

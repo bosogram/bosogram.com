@@ -1,0 +1,367 @@
+{
+ "title": "Bosogram: klient Telegrama na Maca z paskiem przewijania, który nie znika",
+ "desc": "Bosogram to nieoficjalny klient Telegrama na Maca. W czatach, na listach i w panelach szeroki pasek przewijania jest zawsze na ekranie i można go przeciągać. W przygotowaniu.",
+ "h1": "Pasek nie znika.",
+ "sub": "Bosogram to nieoficjalny klient Telegrama na Maca. W każdym długim czacie i na każdej długiej liście jest pasek przewijania, za który da się złapać.",
+ "status": "W przygotowaniu. Na razie nie ma czego pobrać.",
+ "free": "Bezpłatne, wolne oprogramowanie na licencji {gpl}. Jesteśmy na {gh}.",
+ "task": "Gdzieś w tym czacie jest kod do drzwi. Przeciągnij pasek.",
+ "found": "Jest: 4417.",
+ "mode": "Paski",
+ "off": "Zwykłe",
+ "on": "Bosogram",
+ "demo_note": "Działające demo, nie zrzut ekranu",
+ "chat_title": "Nowe mieszkanie",
+ "chat_sub": "Mira, Tom, ty",
+ "search": "Szukaj",
+ "msg": "Wiadomość",
+ "list_label": "Lista czatów",
+ "conv_label": "Rozmowa",
+ "w_h": "Trzy punkty to za mało",
+ "w_p": "Telegram na Maca rysuje pasek o szerokości 3 punktów i chowa go, gdy przestajesz przewijać. W czatach, na listach i w ustawieniach Bosogramu pasek ma 8 punktów, zostaje na miejscu i poszerza się do 10, gdy najedziesz na niego kursorem.",
+ "bars": [
+  [
+   "3 pt",
+   "Telegram na Maca w spoczynku, potem znika"
+  ],
+  [
+   "8 pt",
+   "Bosogram w spoczynku"
+  ],
+  [
+   "10 pt",
+   "Bosogram pod kursorem"
+  ]
+ ],
+ "scale": "W powiększeniu, proporcje dokładne",
+ "p_h": "Wszędzie, gdzie niżej jest coś jeszcze",
+ "p_p": "Także tam, gdzie oryginalna aplikacja wyłącza swój pasek.",
+ "places": [
+  [
+   "Czaty",
+   "Lista rozmów i każda rozmowa na niej."
+  ],
+  [
+   "Pole wiadomości",
+   "Długie wiadomości, kiedy jeszcze je piszesz."
+  ],
+  [
+   "Szkice",
+   "Podgląd sformatowanego szkicu."
+  ],
+  [
+   "Podpisy",
+   "Długi tekst pod zdjęciami, filmami i relacjami."
+  ],
+  [
+   "Ustawienia",
+   "Każda strona, która nie mieści się w oknie."
+  ]
+ ],
+ "rule1": "Pasek leży na krawędzi, więc tekst zachowuje pełną szerokość.",
+ "rule2": "Gdy wszystko się mieści, paska nie ma.",
+ "s_h": "Dwa lata próśb, dwie godziny pracy",
+ "story": [
+  "Dwa lata temu Telegram przestał zauważać ludzi, którzy używają go przy komputerze.",
+  "Skargi się piętrzą. Piszę do wszystkich, do których mogę dotrzeć, i proszę znajomych, żeby przekazali dalej. Piszę też do Pawła Durowa. Wiadomość do niego kosztuje 150 dolarów, a ja płacę za każdą. Odpowiedzi brak.",
+  "Aż przychodzi sobotni wieczór i kolejny iPhone roztrzaskany o ścianę. Muszę coś wygrzebać z Telegrama, a na telefonie oznacza to łamanie palców, psucie wzroku i sięganie gdzieś poza krawędź ekranu.",
+  "Siadam więc do Maca i robię własną wersję. Daję jej pasek przewijania, który widać i za który można złapać, i zabieram się za błędy.",
+  "Zajęło to dwie godziny."
+ ],
+ "asis": "Bosogram to wolne oprogramowanie na licencji {gpl}. Jest udostępniany w takim stanie, w jakim jest, bez żadnej gwarancji.",
+ "q_h": "Zanim zapytasz",
+ "qa": [
+  [
+   "Kiedy będzie można go pobrać?",
+   "Jeszcze nie teraz. Pierwsza wersja jest właśnie składana i sprawdzana. Link do pobrania pojawi się na tej stronie."
+  ],
+  [
+   "Czy to Telegram?",
+   "Nie. To osobna aplikacja, którą tworzy {boso}. Korzysta z Telegram API, a logujesz się na konto Telegram, które już masz."
+  ],
+  [
+   "Czy mogę zostawić zwykłą aplikację?",
+   "Tak. Bosogram to osobna aplikacja i działa obok niej."
+  ],
+  [
+   "Czy kod jest otwarty?",
+   "Tak. Bosogram opiera się na opublikowanym kodzie Telegram for macOS i zachowuje jego licencję, {gpl}: wolno go używać, badać, zmieniać i przekazywać dalej. Ta strona i ikona są już na {gh}. Kod aplikacji pojawi się tam razem z pierwszą wersją."
+  ]
+ ],
+ "end": "Nic się nie chowa.",
+ "cats": "Dedykowane trzem ukochanym kotom.",
+ "legal": "Bosogram to nieoficjalna aplikacja. Korzysta z Telegram API i jest częścią ekosystemu Telegrama, ale nie jest tworzona ani zatwierdzona przez Telegram.",
+ "privacy": "Ta strona nie zapisuje plików cookie i nie używa narzędzi analitycznych.",
+ "made": "Zrobione w BOSO",
+ "lic": "Licencja: GNU GPL v2",
+ "skip": "Przejdź do treści",
+ "lang_label": "Język",
+ "days": [
+  "3 marca",
+  "4 marca",
+  "18 marca",
+  "2 kwietnia",
+  "Dzisiaj"
+ ],
+ "chats": [
+  [
+   "Nowe mieszkanie",
+   "Mira: Przewiń w górę.",
+   "14:20",
+   ""
+  ],
+  [
+   "Tata",
+   "Najpierw zadzwoń po hydraulika",
+   "13:02",
+   "2"
+  ],
+  [
+   "Klub książki",
+   "Dziewiąty rozdział do piątku",
+   "12:41",
+   ""
+  ],
+  [
+   "Nina",
+   "Zdjęcie",
+   "11:15",
+   "1"
+  ],
+  [
+   "Bieganie, wtorki",
+   "Szósta to za wcześnie",
+   "10:58",
+   ""
+  ],
+  [
+   "Studio",
+   "Pliki są w folderze",
+   "09:30",
+   ""
+  ],
+  [
+   "Leo",
+   "Dzięki!",
+   "09:12",
+   ""
+  ],
+  [
+   "Sąsiedzi",
+   "Paczka na trzecim piętrze",
+   "sob.",
+   "7"
+  ],
+  [
+   "Anna K.",
+   "Widzimy się na dworcu",
+   "sob.",
+   ""
+  ],
+  [
+   "Ogród",
+   "Figowiec przeżył",
+   "pt.",
+   ""
+  ],
+  [
+   "Dentysta",
+   "Poniedziałek, 15:00",
+   "pt.",
+   ""
+  ],
+  [
+   "Max",
+   "Wiadomość głosowa",
+   "czw.",
+   ""
+  ],
+  [
+   "Na północ",
+   "Prom o siódmej",
+   "czw.",
+   ""
+  ],
+  [
+   "Olga",
+   "Znalazłam twój szalik",
+   "śr.",
+   ""
+  ],
+  [
+   "Szachy",
+   "Twój ruch",
+   "śr.",
+   ""
+  ],
+  [
+   "Zapisane",
+   "Farba: RAL 7044",
+   "wt.",
+   ""
+  ]
+ ],
+ "msgs": [
+  [
+   "#",
+   0
+  ],
+  [
+   "Mira",
+   "Mamy mieszkanie!"
+  ],
+  [
+   "Tom",
+   "Trzecie piętro bez windy. Już zacząłem narzekać."
+  ],
+  [
+   "me",
+   "Kto niesie pianino?"
+  ],
+  [
+   "Mira",
+   "Tom."
+  ],
+  [
+   "Tom",
+   "Tom nie niesie."
+  ],
+  [
+   "me",
+   "Kiedy dostaniemy klucze?"
+  ],
+  [
+   "Mira",
+   "Jutro o dziesiątej. Właściciel zostawi je na dole."
+  ],
+  [
+   "#",
+   1
+  ],
+  [
+   "Tom",
+   "Jestem na miejscu. Drzwi chcą kodu."
+  ],
+  [
+   "*",
+   "Mira",
+   "Kod do drzwi: 4417, potem znaczek klucza."
+  ],
+  [
+   "Tom",
+   "Wszedłem. Pachnie farbą i dobrymi decyzjami."
+  ],
+  [
+   "me",
+   "Zmierz ścianę w kuchni, proszę."
+  ],
+  [
+   "Tom",
+   "2,64 m."
+  ],
+  [
+   "me",
+   "Półka ma 2,65."
+  ],
+  [
+   "Mira",
+   "No oczywiście."
+  ],
+  [
+   "#",
+   2
+  ],
+  [
+   "Mira",
+   "Elektryk w czwartek, między dziewiątą rano a czwartkowym wieczorem."
+  ],
+  [
+   "me",
+   "Posiedzę tam z książką."
+  ],
+  [
+   "Tom",
+   "Weź dwie."
+  ],
+  [
+   "me",
+   "Przyszedł. Cztery gniazdka działają, jedno ma własne zdanie."
+  ],
+  [
+   "Mira",
+   "Które?"
+  ],
+  [
+   "me",
+   "To za lodówką."
+  ],
+  [
+   "Tom",
+   "Czyli nikt się nigdy nie dowie."
+  ],
+  [
+   "Mira",
+   "Ja będę wiedzieć."
+  ],
+  [
+   "#",
+   3
+  ],
+  [
+   "Tom",
+   "Bus zamówiony na sobotę, ósma rano."
+  ],
+  [
+   "me",
+   "Ósma rano to plotka."
+  ],
+  [
+   "Mira",
+   "Kartony są ponumerowane. Kuchnia od 1 do 14."
+  ],
+  [
+   "Tom",
+   "A co jest w 15?"
+  ],
+  [
+   "Mira",
+   "O piętnastce nie rozmawiamy."
+  ],
+  [
+   "me",
+   "Grzechocze."
+  ],
+  [
+   "Tom",
+   "Pianino zostaje u mojej siostry."
+  ],
+  [
+   "Mira",
+   "Najlepsza wiadomość w tym czacie."
+  ],
+  [
+   "#",
+   4
+  ],
+  [
+   "Mira",
+   "Ostatni karton już na górze."
+  ],
+  [
+   "me",
+   "Lampa żyje?"
+  ],
+  [
+   "Tom",
+   "Lampa dojechała."
+  ],
+  [
+   "me",
+   "Czekajcie, jaki był ten kod do drzwi?"
+  ],
+  [
+   "Mira",
+   "Przewiń w górę."
+  ]
+ ]
+}
