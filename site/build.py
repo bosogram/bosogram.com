@@ -2,7 +2,7 @@
 """Собрать сайт bosogram.com в site/dist: английский в корне, остальные языки в /код/.  python3 site/build.py"""
 import hashlib, pathlib, re, shutil
 from html import escape as e
-from text import load
+from text import LANGS, load
 
 H = pathlib.Path(__file__).parent; B = H.parent / "brand"; D = H / "dist"; URL = "https://bosogram.com"; ALL = load()
 GH = "https://github.com/bosogram"; GPL = GH + "/bosogram.com/blob/main/LICENSE"
@@ -26,8 +26,11 @@ def head(h1):      # доля от полного размера заголов�
 def hreflang(t): return "zh-Hans" if t["code"] == "zh" else t["code"]
 
 
+def flag(t): return f'<i class="fl" style="--i:{list(LANGS).index(t["code"])}"></i>'
+
+
 def tongues(t):
-    return "".join(f'<li><a href="{x["path"]}" lang="{x["lang"]}" hreflang="{hreflang(x)}"{" aria-current=page" if x is t else ""}>{x["name"]}</a></li>' for x in ALL.values())
+    return "".join(f'<li><a href="{x["path"]}" lang="{x["lang"]}" hreflang="{hreflang(x)}"{" aria-current=page" if x is t else ""}>{flag(x)}{x["name"]}</a></li>' for x in ALL.values())
 
 
 def chats(t):
@@ -77,7 +80,7 @@ def markup(t):
 <body>
 <a class="skip" href="#main">{g['skip']}</a>
 <div class="hero">
-<header><a class="logo" href="{g['path']}">{inline('wordmark-white.svg', 'wm', 'Bosogram')}</a><nav><a href="{GH}">GitHub</a><details class="langs"><summary aria-label="{g['lang_label']}: {g['name']}"><span>{g['name']}</span><span>{g['code'].upper()}</span></summary><ul>{tongues(t)}</ul></details></nav></header>
+<header><a class="logo" href="{g['path']}">{inline('wordmark-white.svg', 'wm', 'Bosogram')}</a><nav><a href="{GH}">GitHub</a><details class="langs"><summary aria-label="{g['lang_label']}: {g['name']}">{flag(t)}<span>{g['name']}</span></summary><ul>{tongues(t)}</ul></details></nav></header>
 <main id="main">
 <div class="say"><h1>{g['h1']}</h1><p class="sub">{g['sub']}</p><p class="status">{g['status']}</p><p class="free">{g['free']}</p></div>
 <div class="try">

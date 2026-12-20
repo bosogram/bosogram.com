@@ -101,7 +101,7 @@ T = {
 
 # Код в адресе: (lang для браузера и поисковиков, название языка). Английский лежит в корне, остальные в /код/. Тексты en и ru здесь, прочие в lang/код.json.
 LANGS = {"en": ("en", "English"), "ar": ("ar", "العربية"), "de": ("de", "Deutsch"), "es": ("es", "Español"), "fa": ("fa", "فارسی"), "fr": ("fr", "Français"),
-         "hi": ("hi", "हिन्दी"), "id": ("id", "Bahasa Indonesia"), "it": ("it", "Italiano"), "ja": ("ja", "日本語"), "ko": ("ko", "한국어"), "nl": ("nl", "Nederlands"),
+         "hi": ("hi", "हिन्दी"), "id": ("id", "Indonesia"), "it": ("it", "Italiano"), "ja": ("ja", "日本語"), "ko": ("ko", "한국어"), "nl": ("nl", "Nederlands"),
          "pl": ("pl", "Polski"), "pt": ("pt-BR", "Português"), "ru": ("ru", "Русский"), "tr": ("tr", "Türkçe"), "uk": ("uk", "Українська"), "uz": ("uz", "O‘zbekcha"),
          "vi": ("vi", "Tiếng Việt"), "zh": ("zh-Hans", "简体中文")}
 RTL = {"ar", "fa"}
