@@ -15,7 +15,7 @@ def inline(name, cls, label=""):
     return s.replace("<svg ", f'<svg class="{cls}" ' + (f'role="img" aria-label="{label}" ' if label else 'aria-hidden="true" '), 1)
 
 
-def links(s): return e(s).replace("{gh}", f'<a href="{GH}">GitHub</a>').replace("{gpl}", f'<a href="{GPL}">GNU GPL v2</a>')      # {gh} и {gpl} в text.py
+def links(s): return e(s).replace("{gh}", f'<a href="{GH}">GitHub</a>').replace("{gpl}", f'<a href="{GPL}">GNU GPL v2</a>').replace("{boso}", '<a href="https://boso.com">BOSO&nbsp;GROUP&nbsp;LLC</a>')      # {gh}, {gpl} и {boso} в text.py
 
 
 def chats(t):
