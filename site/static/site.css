@@ -23,12 +23,13 @@ a { color: inherit; text-underline-offset: .2em; }
 .hero :focus-visible { outline-color: #fff; } .win :focus-visible { outline-color: var(--ink); }
 header { display: flex; justify-content: space-between; align-items: center; padding: clamp(18px, 3vh, 34px) 0; }
 header .wm { height: 46px; width: auto; }
-.lang { min-height: 44px; display: inline-flex; align-items: center; font-weight: 500; }
+nav { display: flex; gap: clamp(18px, 2vw, 32px); } nav a { min-height: 44px; display: inline-flex; align-items: center; font-weight: 500; }
 main { flex: 1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4.5vw, 80px); align-items: center; }
 h1 { font-size: clamp(52px, 7.2vw, 124px); line-height: .94; }
 :lang(ru) h1 { font-size: clamp(46px, 6.1vw, 104px); }
 .sub { font-size: clamp(18px, 1.45vw, 23px); line-height: 1.42; margin-top: clamp(20px, 3vh, 36px); max-width: 30em; }
 .status { display: flex; align-items: center; gap: 14px; font-weight: 600; margin-top: clamp(20px, 3vh, 36px); }
+.free { margin-top: 10px; }
 .status img { filter: drop-shadow(0 6px 12px rgb(0 20 20 / .4)); margin-left: -6px; }
 .stage { position: relative; --cat: clamp(112px, 11vw, 168px); }
 /* Кот лежит лапами на верхнем крае окна: ниже края 38 из 208 частей его высоты */
@@ -102,7 +103,7 @@ footer { background: var(--ink); color: #fff; padding: var(--gap) var(--pad) 40p
 .end { color: var(--or); font-size: clamp(48px, 10.4vw, 190px); } .cats { font-size: clamp(22px, 2.4vw, 38px); font-weight: 650; letter-spacing: -.02em; margin-top: 24px; }
 footer .wm { height: 60px; width: auto; margin-top: clamp(48px, 8vw, 120px); }
 footer :focus-visible, .where :focus-visible { outline-color: #fff; }
-.foot { color: #c5cdcd; display: grid; grid-template-columns: 2fr 1fr auto; gap: 24px 48px; margin-top: 26px; font-size: 15px; } .foot p { max-width: 44em; } .foot p:last-child { display: flex; gap: 24px; } .foot a { font-weight: 600; }
+.foot { color: #c5cdcd; display: grid; grid-template-columns: 2fr 1fr auto; gap: 24px 48px; margin-top: 26px; font-size: 15px; } .foot p { max-width: 44em; } .foot p:last-child { display: flex; flex-wrap: wrap; gap: 10px 24px; } .foot a { font-weight: 600; }
 
 @media (max-width: 1060px) {
   main, .width, .story, .qa { grid-template-columns: minmax(0, 1fr); } main { align-content: start; padding-top: 12px; } .width .txt { padding-bottom: 0; }
@@ -112,6 +113,8 @@ footer :focus-visible, .where :focus-visible { outline-color: #fff; }
   body { font-size: 17px; } .win { grid-template-columns: minmax(0, 1fr); height: 480px; } .side { display: none; } .m { max-width: 84%; }
   .track { width: 34px; } .where li { grid-template-columns: 1fr; padding-right: 22px; } .rules { grid-template-columns: 1fr; gap: 14px; } figcaption { font-size: 13.5px; min-height: 8em; } .bars { gap: 12px; } .bar > div { min-height: 260px; }
 }
+/* Узкий телефон: логотип, GitHub и язык в одну строку */
+@media (max-width: 480px) { header { gap: 12px; } header .wm { height: clamp(20px, calc(14.5vw - 24px), 46px); } nav { gap: 14px; font-size: 16px; } footer .wm { height: auto; max-width: 100%; } .seg button { padding: 0 14px; } .seg span { margin-right: 10px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 .nf { color: var(--ink); display: grid; place-content: center; min-height: 100vh; text-align: center; background: var(--or); } .nf h1 { font-size: 160px; }

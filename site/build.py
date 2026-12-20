@@ -5,6 +5,7 @@ from html import escape as e
 from text import T
 
 H = pathlib.Path(__file__).parent; B = H.parent / "brand"; D = H / "dist"; URL = "https://bosogram.com"
+GH = "https://github.com/bosogram"; GPL = GH + "/bosogram.com/blob/main/LICENSE"
 VER = hashlib.sha256((H / "static/site.css").read_bytes() + (H / "static/site.js").read_bytes()).hexdigest()[:8]
 
 
@@ -12,6 +13,9 @@ def inline(name, cls, label=""):
     s = (B / name).read_text()
     s = re.sub(r"<title>.*?</title>", "", s)
     return s.replace("<svg ", f'<svg class="{cls}" ' + (f'role="img" aria-label="{label}" ' if label else 'aria-hidden="true" '), 1)
+
+
+def links(s): return e(s).replace("{gh}", f'<a href="{GH}">GitHub</a>').replace("{gpl}", f'<a href="{GPL}">GNU GPL v2</a>')      # {gh} и {gpl} в text.py
 
 
 def chats(t):
@@ -42,10 +46,10 @@ def tidy(h, lang):      # неразрывные пробелы: тире не �
 
 
 def markup(t):
-    g = {k: e(v) for k, v in t.items() if isinstance(v, str)}
+    g = {k: links(v) for k, v in t.items() if isinstance(v, str)}
     bars = "".join(f'<figure class="bar b{i}"><div><i></i></div><figcaption><b>{a}</b>{e(b)}</figcaption></figure>' for i, (a, b) in enumerate(t["bars"]))
     places = "".join(f"<li><b>{e(a)}</b><span>{e(b)}</span></li>" for a, b in t["places"])
-    qa = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in t["qa"])
+    qa = "".join(f"<div><dt>{e(a)}</dt><dd>{links(b)}</dd></div>" for a, b in t["qa"])
     story = "".join(f"<p>{e(x)}</p>" for x in t["story"])
     bar = '<div class="track" aria-hidden="true"><div class="knob"></div></div>'
     return f"""<!DOCTYPE html>
@@ -61,9 +65,9 @@ def markup(t):
 <body>
 <a class="skip" href="#main">{g['skip']}</a>
 <div class="hero">
-<header><a class="logo" href="{g['path']}">{inline('wordmark-white.svg', 'wm', 'Bosogram')}</a><a class="lang" href="{g['other']}" hreflang="{g['other_lang']}" lang="{g['other_lang']}">{g['other_name']}</a></header>
+<header><a class="logo" href="{g['path']}">{inline('wordmark-white.svg', 'wm', 'Bosogram')}</a><nav><a href="{GH}">GitHub</a><a href="{g['other']}" hreflang="{g['other_lang']}" lang="{g['other_lang']}">{g['other_name']}</a></nav></header>
 <main id="main">
-<div class="say"><h1>{g['h1']}</h1><p class="sub">{g['sub']}</p><p class="status">{g['status']}</p></div>
+<div class="say"><h1>{g['h1']}</h1><p class="sub">{g['sub']}</p><p class="status">{g['status']}</p><p class="free">{g['free']}</p></div>
 <div class="try">
 <p class="task" aria-live="polite" data-found="{g['found']}">{g['task']}</p>
 <div class="stage">{inline('peek.svg', 'cat')}<div class="win" data-mode="on">
@@ -78,7 +82,7 @@ def markup(t):
 <section class="where"><div class="txt"><h2>{g['p_h']}</h2><p>{g['p_p']}</p></div><ul>{places}</ul><div class="rules"><p>{g['rule1']}</p><p>{g['rule2']}</p></div></section>
 <section class="story"><h2>{g['s_h']}</h2><div>{story}<p class="asis">{g['asis']}</p></div></section>
 <section class="qa"><h2>{g['q_h']}</h2><dl>{qa}</dl></section>
-<footer><p class="end">{g['end']}</p><p class="cats">{g['cats']}</p>{inline('wordmark-white.svg', 'wm')}<div class="foot"><p>{g['legal']}</p><p>{g['privacy']}</p><p><a href="https://boso.com">{g['made']}</a><a href="{g['other']}" hreflang="{g['other_lang']}" lang="{g['other_lang']}">{g['other_name']}</a></p></div></footer>
+<footer><p class="end">{g['end']}</p><p class="cats">{g['cats']}</p>{inline('wordmark-white.svg', 'wm')}<div class="foot"><p>{g['legal']}</p><p>{g['privacy']}</p><p><a href="{GH}">GitHub</a><a href="{GPL}">{g['lic']}</a><a href="https://boso.com">{g['made']}</a><a href="{g['other']}" hreflang="{g['other_lang']}" lang="{g['other_lang']}">{g['other_name']}</a></p></div></footer>
 </body>
 </html>
 """
